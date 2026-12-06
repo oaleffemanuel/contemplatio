@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../l10n/strings.dart';
 import '../widgets/readable_width.dart';
 import '../data/content_repository.dart';
 import '../data/lumen_settings.dart';
 import '../data/models.dart';
 import '../widgets/cards.dart';
+import '../widgets/language_notice.dart';
 import '../widgets/sacred_image.dart';
 
 /// "Com os santos": what the saints wrote on each mystery, to read apart
@@ -57,6 +59,8 @@ class _SaintWorkScreenState extends State<SaintWorkScreen> {
                   widget.work.description,
                   style: LumenType.caption.copyWith(fontSize: 14),
                 ),
+                const SizedBox(height: 10),
+                LanguageNotice(contentLanguage: widget.work.language),
                 for (final set in sets) ...[
                   SectionLabel(set.title),
                   for (final e in widget.work.entries.where(
@@ -65,7 +69,7 @@ class _SaintWorkScreenState extends State<SaintWorkScreen> {
                     ListCard(
                       image: set.mysteries[e.mystery - 1].image,
                       title: e.title,
-                      subtitle: '${e.mystery}º mistério',
+                      subtitle: S.of(context).mysteryOrdinal(e.mystery),
                       onTap:
                           () => Navigator.of(context).push(
                             MaterialPageRoute<void>(
@@ -129,7 +133,9 @@ class SaintReadingScreen extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            '${setTitle.toUpperCase()} · ${entry.mystery}º',
+                            S
+                                .of(context)
+                                .saintsEntryEyebrow(setTitle, entry.mystery),
                             style: LumenType.eyebrow(LumenColors.onHeroMuted),
                           ),
                           const SizedBox(height: 6),
@@ -156,6 +162,7 @@ class SaintReadingScreen extends StatelessWidget {
               ),
               sliver: SliverList.list(
                 children: [
+                  LanguageNotice(contentLanguage: work.language),
                   for (final p in entry.paragraphs)
                     Padding(
                       padding: const EdgeInsets.only(bottom: 14),

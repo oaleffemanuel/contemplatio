@@ -1,0 +1,493 @@
+{
+  "sets": [
+    {
+      "id": "joyful",
+      "title": "Misterios gozosos",
+      "short_title": "Gozosos",
+      "mysteries": [
+        {
+          "number": 1,
+          "name": "La Anunciación",
+          "image": "joyful_1_annunciation_1.jpg",
+          "meditations": [
+            "Jesús, que te diga «sí» en las cosas pequeñas, con alegría.",
+            "María, haz mi corazón disponible a la voluntad de Dios, sin condiciones.",
+            "Señor, que trabaje bien y en paz, porque contigo todo tiene sentido.",
+            "Madre nuestra, enséñame a comenzar y a recomenzar: hoy, ahora.",
+            "Jesús, crece en mí: menos yo, más Tú.",
+            "María, llena de gracia, enséñame a escuchar.",
+            "Señor, aquí estoy: hágase en mí tu voluntad.",
+            "Jesús, que guarde tu Palabra en el corazón."
+          ],
+          "images": [
+            "joyful_1_annunciation_1.jpg",
+            "joyful_1_annunciation_opt2.jpg",
+            "joyful_1_annunciation_opt4.jpg",
+            "joyful_1_annunciation_opt1.jpg",
+            "joyful_1_annunciation_opt5.jpg",
+            "joyful_1_annunciation_2.jpg"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "La Visitación",
+          "image": "joyful_2_visitation_1.jpg",
+          "meditations": [
+            "María, dame prisa por servir, sin excusas.",
+            "Jesús, que lleve tu presencia a los demás con sencillez.",
+            "Señor, sácame del centro: hazme instrumento.",
+            "Madre nuestra, que tenga un corazón grande y práctico.",
+            "Jesús, que santifique lo cotidiano con caridad concreta.",
+            "María, que también mi alma proclame la grandeza del Señor.",
+            "Jesús, que reconozca tu presencia en los demás.",
+            "Madre nuestra, dame alegría para llevar a Jesús a quien lo necesita."
+          ],
+          "images": [
+            "joyful_2_visitation_2.jpg",
+            "joyful_2_visitation_opt2.jpg",
+            "joyful_2_visitation_opt5.jpg",
+            "joyful_2_visitation_1.jpg",
+            "joyful_2_visitation_opt1.jpg",
+            "joyful_2_visitation_opt3.jpg",
+            "joyful_2_visitation_opt4.jpg"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "El Nacimiento de Jesús",
+          "image": "joyful_3_nativity_1.jpg",
+          "meditations": [
+            "Niño Jesús, haz mi corazón sencillo y verdadero.",
+            "Señor, que te encuentre en el silencio, sin ruido por dentro.",
+            "María, ayúdame a amar la pobreza de corazón: desprendimiento y alegría.",
+            "Jesús, que mi casa sea lugar de paz y presencia de Dios.",
+            "Dios mío, que no me acostumbre al milagro de tu amor.",
+            "Niño Jesús, ven a nacer en mi corazón.",
+            "José, enséñame a cuidar de Jesús y de María.",
+            "Gloria a Dios en el cielo y paz en mi casa."
+          ],
+          "images": [
+            "joyful_3_nativity_1.jpg",
+            "joyful_3_nativity_2.jpg",
+            "joyful_3_nativity_opt2.jpg",
+            "joyful_3_nativity_opt3.jpg",
+            "joyful_3_nativity_opt5.jpg",
+            "joyful_3_nativity_opt4.jpg"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "La Presentación de Jesús en el Templo",
+          "image": "joyful_4_presentation_1.jpg",
+          "meditations": [
+            "Señor, recibe mi vida: es tuya, sin reservas.",
+            "María, enséñame a obedecer con paz, aun sin entenderlo todo.",
+            "Jesús, que cumpla mi deber de cada día con amor.",
+            "Madre nuestra, hazme fiel: firme en las cosas pequeñas.",
+            "Señor, dame pureza de intención: solo por ti, solo contigo.",
+            "Jesús, luz de las naciones, ilumina mis pasos.",
+            "María, que una mis dolores a los tuyos.",
+            "Señor, que espere en ti como Simeón y Ana."
+          ],
+          "images": [
+            "joyful_4_presentation_1.jpg",
+            "joyful_4_presentation_opt1.jpg",
+            "joyful_4_presentation_opt3.jpg",
+            "joyful_4_presentation_opt4.jpg",
+            "joyful_4_presentation_opt5.jpg",
+            "joyful_4_presentation_opt2.jpg",
+            "joyful_4_presentation_2.jpg"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "El Niño Jesús perdido y hallado en el Templo",
+          "image": "joyful_5_finding_1.jpg",
+          "meditations": [
+            "Jesús, que te busque de verdad, con perseverancia.",
+            "Señor, cuando me distraiga, tráeme de vuelta con ternura.",
+            "María, guía mi vida interior: oración sencilla y constante.",
+            "Jesús, que ame las cosas del Padre con alegría y orden.",
+            "Señor, que sepa «perder» el tiempo contigo: es la mejor inversión.",
+            "Jesús, que nunca te pierda por el pecado.",
+            "María, cuando te busque, muéstrame a tu Hijo.",
+            "Señor, que crezca en sabiduría y en gracia."
+          ],
+          "images": [
+            "joyful_5_finding_2.jpg",
+            "joyful_5_finding_opt4.jpg",
+            "joyful_5_finding_opt1.jpg",
+            "joyful_5_finding_opt2.jpg",
+            "joyful_5_finding_opt3.jpg",
+            "joyful_5_finding_1.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luminous",
+      "title": "Misterios luminosos",
+      "short_title": "Luminosos",
+      "mysteries": [
+        {
+          "number": 1,
+          "name": "El Bautismo de Jesús en el Jordán",
+          "image": "luminous_1_baptism_1.jpg",
+          "meditations": [
+            "Padre, recuérdame quién soy: tu hijo amado.",
+            "Jesús, purifica mis intenciones y mi mirada.",
+            "Espíritu Santo, guía mis decisiones: con luz y valentía.",
+            "Señor, que viva con dignidad cristiana en mi trabajo.",
+            "Madre nuestra, llévame a Jesús: siempre.",
+            "Jesús, que viva la gracia de mi bautismo.",
+            "Espíritu Santo, desciende sobre mí como descendiste sobre Jesús.",
+            "Señor, lávame de nuevo: quiero ser todo tuyo."
+          ],
+          "images": [
+            "luminous_1_baptism_opt1.jpg",
+            "luminous_1_baptism_opt3.jpg",
+            "luminous_1_baptism_opt4.jpg",
+            "luminous_1_baptism_2.jpg",
+            "luminous_1_baptism_opt5.jpg",
+            "luminous_1_baptism_1.jpg"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "Las Bodas de Caná",
+          "image": "luminous_2_cana_1.jpg",
+          "meditations": [
+            "María, presenta mis necesidades a Jesús, sin miedo.",
+            "Señor, convierte mi agua en vino: la rutina en amor.",
+            "Jesús, confío: «haced lo que Él os diga».",
+            "Madre nuestra, enséñame a obedecer con alegría.",
+            "Señor, que no me queje: que recomience.",
+            "Jesús, bendice a las familias y a los que se aman.",
+            "María, fíjate en lo que falta en mi casa.",
+            "Señor, guarda el mejor vino para el final."
+          ],
+          "images": [
+            "luminous_2_cana_1.jpg",
+            "luminous_2_cana_opt2.jpg",
+            "luminous_2_cana_2.jpg",
+            "luminous_2_cana_opt1.jpg",
+            "luminous_2_cana_opt4.jpg",
+            "luminous_2_cana_opt5.jpg",
+            "luminous_2_cana_opt3.jpg"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "El Anuncio del Reino de Dios",
+          "image": "luminous_3_kingdom_1.jpg",
+          "meditations": [
+            "Jesús, que me convierta hoy: sin aplazarlo.",
+            "Señor, hazme sencillo: fe sin complicaciones.",
+            "Que lleve tu Reino con alegría en lo ordinario.",
+            "Jesús, dame hambre de santidad: de verdad.",
+            "Madre nuestra, ayúdame a ser luz en mi ambiente.",
+            "Jesús, que busque primero tu Reino.",
+            "Señor, dame un corazón de pobre y de niño.",
+            "Jesús, perdóname: creo en tu misericordia."
+          ],
+          "images": [
+            "luminous_3_kingdom_opt6.jpg",
+            "luminous_3_kingdom_1.jpg",
+            "luminous_3_kingdom_opt1.jpg",
+            "luminous_3_kingdom_opt2.jpg",
+            "luminous_3_kingdom_opt3.jpg",
+            "luminous_3_kingdom_opt4.jpg",
+            "luminous_3_kingdom_2.jpg"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "La Transfiguración",
+          "image": "luminous_4_transfiguration_1.jpg",
+          "meditations": [
+            "Jesús, déjame mirarte: y cambiar por dentro.",
+            "Señor, fortalece mi fe cuando llegue la cruz.",
+            "Que escuche tu voz y obedezca, con paz.",
+            "Cristo, transfigura mi trabajo: que sea oración.",
+            "María, sostén mi fidelidad: hoy y siempre.",
+            "Señor, qué bien se está aquí contigo.",
+            "Jesús, muéstrame tu rostro.",
+            "Padre, que escuche a tu Hijo amado."
+          ],
+          "images": [
+            "luminous_4_transfiguration_opt3.jpg",
+            "luminous_4_transfiguration_opt5.jpg",
+            "luminous_4_transfiguration_1.jpg",
+            "luminous_4_transfiguration_opt1.jpg",
+            "luminous_4_transfiguration_opt2.jpg",
+            "luminous_4_transfiguration_2.jpg"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "La Institución de la Eucaristía",
+          "image": "luminous_5_eucharist_1.jpg",
+          "meditations": [
+            "Jesús Eucaristía, quédate conmigo.",
+            "Señor, aumenta mi hambre de ti.",
+            "Que te reciba con el alma limpia y el corazón ardiente.",
+            "Jesús, enséñame a amar como tú amas: hasta el extremo.",
+            "Madre nuestra, llévame a la Misa: con deseo y gratitud.",
+            "Jesús, creo que estás aquí.",
+            "Señor, no soy digno: pero di una sola palabra.",
+            "Jesús, haz de mí un sagrario vivo."
+          ],
+          "images": [
+            "luminous_5_eucharist_1.jpg",
+            "luminous_5_eucharist_opt1.jpg",
+            "luminous_5_eucharist_opt4.jpg",
+            "luminous_5_eucharist_2.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorrowful",
+      "title": "Misterios dolorosos",
+      "short_title": "Dolorosos",
+      "mysteries": [
+        {
+          "number": 1,
+          "name": "La Oración de Jesús en el Huerto",
+          "image": "sorrowful_1_agony_1.jpg",
+          "meditations": [
+            "Jesús, que acepte la voluntad del Padre con paz.",
+            "Señor, en mis angustias, hazme firme.",
+            "Que vele y ore, sin huir.",
+            "Jesús, dame fortaleza para decir «hágase».",
+            "Madre nuestra, toma mi mano cuando tiemble.",
+            "Padre, que no se haga mi voluntad, sino la tuya.",
+            "Jesús, que no te deje solo.",
+            "Señor, dame fuerza cuando rezar me cueste."
+          ],
+          "images": [
+            "sorrowful_1_agony_2.jpg",
+            "sorrowful_1_agony_opt3.jpg",
+            "sorrowful_1_agony_opt4.jpg",
+            "sorrowful_1_agony_1.jpg",
+            "sorrowful_1_agony_opt1.jpg",
+            "sorrowful_1_agony_opt5.jpg",
+            "sorrowful_1_agony_opt2.jpg"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "La Flagelación del Señor",
+          "image": "sorrowful_2_scourging_1.jpg",
+          "meditations": [
+            "Señor, sáname por tus llagas.",
+            "Jesús, dame dominio de mí: corazón limpio y fuerte.",
+            "Que sea un penitente alegre: sin dramas.",
+            "Señor, que venza la pereza con amor.",
+            "Madre nuestra, ayúdame a recomenzar con humildad.",
+            "Jesús, por tus llagas, cura las mías.",
+            "Señor, que ofrezca el cansancio del cuerpo.",
+            "Jesús, dame pureza: cuerpo y alma para ti."
+          ],
+          "images": [
+            "sorrowful_2_scourging_opt2.jpg",
+            "sorrowful_2_scourging_opt3.jpg",
+            "sorrowful_2_scourging_2.jpg",
+            "sorrowful_2_scourging_1.jpg",
+            "sorrowful_2_scourging_opt4.jpg",
+            "sorrowful_2_scourging_opt1.jpg",
+            "sorrowful_2_scourging_opt5.jpg"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "La Coronación de espinas",
+          "image": "sorrowful_3_thorns_1.jpg",
+          "meditations": [
+            "Jesús, Rey humillado, reina en mí.",
+            "Señor, enséñame a callar y a amar.",
+            "Que no busque aplausos: solo fidelidad.",
+            "Jesús, dame humildad y alegría.",
+            "Madre nuestra, líbrame de la vanidad que me roba la paz.",
+            "Jesús, que acepte ser olvidado por amor.",
+            "Señor, líbrame de la crítica y de la ironía.",
+            "Jesús, Rey coronado de espinas, te elijo a ti."
+          ],
+          "images": [
+            "sorrowful_3_thorns_opt3.jpg",
+            "sorrowful_3_thorns_1.jpg",
+            "sorrowful_3_thorns_opt1.jpg",
+            "sorrowful_3_thorns_opt2.jpg",
+            "sorrowful_3_thorns_opt4.jpg",
+            "sorrowful_3_thorns_opt5.jpg",
+            "sorrowful_3_thorns_2.jpg"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "Jesús con la Cruz a cuestas",
+          "image": "sorrowful_4_cross_opt1.jpg",
+          "meditations": [
+            "Señor, ayúdame a llevar mi cruz con amor.",
+            "Jesús, que no me queje: que ofrezca.",
+            "Que sea constante: aun cansado.",
+            "Jesús, dame paciencia con los demás y conmigo.",
+            "Madre nuestra, enséñame a amar el camino de la cruz.",
+            "Jesús, que sea tu Cireneo.",
+            "Señor, cuando caiga, ayúdame a levantarme.",
+            "María, sal a mi encuentro en el camino."
+          ],
+          "images": [
+            "sorrowful_4_cross_opt5.jpg",
+            "sorrowful_4_cross_opt3.jpg",
+            "sorrowful_4_cross_opt1.jpg",
+            "sorrowful_4_cross_opt2.jpg",
+            "sorrowful_4_cross_opt4.jpg"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "La Crucifixión y Muerte del Señor",
+          "image": "sorrowful_5_crucifixion_1.jpg",
+          "meditations": [
+            "Jesús crucificado, te adoro y te amo.",
+            "Señor, perdóname: y enséñame a perdonar.",
+            "Jesús, que te ame hasta el final.",
+            "Que viva con gratitud: tú moriste por mí.",
+            "Madre nuestra, ponme junto a la Cruz, fiel y en paz.",
+            "Padre, en tus manos encomiendo mi espíritu.",
+            "Jesús, acuérdate de mí en tu Reino.",
+            "María, ahí tienes a tu hijo: recíbeme."
+          ],
+          "images": [
+            "sorrowful_5_crucifixion_1.jpg",
+            "sorrowful_5_crucifixion_opt3.jpg",
+            "sorrowful_5_crucifixion_opt4.jpg",
+            "sorrowful_5_crucifixion_opt1.jpg",
+            "sorrowful_5_crucifixion_opt2.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glorious",
+      "title": "Misterios gloriosos",
+      "short_title": "Gloriosos",
+      "mysteries": [
+        {
+          "number": 1,
+          "name": "La Resurrección del Señor",
+          "image": "glorious_1_resurrection_1.jpg",
+          "meditations": [
+            "Cristo resucitado, renueva mi esperanza.",
+            "Señor, dame la alegría verdadera: la tuya.",
+            "Jesús, hazme recomenzar con valentía.",
+            "Que viva como resucitado: sin miedo.",
+            "Madre nuestra, enséñame a sonreír por dentro: Dios ha vencido.",
+            "Jesús vivo, camina conmigo como en Emaús.",
+            "Señor, que no busque entre los muertos al que vive.",
+            "Aleluya: Cristo ha vencido la muerte y el pecado."
+          ],
+          "images": [
+            "glorious_1_resurrection_1.jpg",
+            "glorious_1_resurrection_opt2.jpg",
+            "glorious_1_resurrection_2.jpg",
+            "glorious_1_resurrection_opt1.jpg",
+            "glorious_1_resurrection_opt5.jpg",
+            "glorious_1_resurrection_opt3.jpg",
+            "glorious_1_resurrection_opt4.jpg"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "La Ascensión del Señor",
+          "image": "glorious_2_ascension_1.jpg",
+          "meditations": [
+            "Señor, que tenga el Cielo en el horizonte.",
+            "Jesús, aumenta mi fe en las cosas invisibles.",
+            "Que trabaje bien aquí, pensando en lo alto.",
+            "Señor, dame audacia para anunciarte con la vida.",
+            "Madre nuestra, guarda mi corazón: firme, alegre, fiel.",
+            "Jesús, tú estás conmigo todos los días.",
+            "Señor, que no me quede parado mirando al cielo.",
+            "Jesús, prepárame un lugar junto a ti."
+          ],
+          "images": [
+            "glorious_2_ascension_opt6.jpg",
+            "glorious_2_ascension_2.jpg",
+            "glorious_2_ascension_opt1.jpg",
+            "glorious_2_ascension_opt4.jpg",
+            "glorious_2_ascension_1.jpg",
+            "glorious_2_ascension_opt2.jpg"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "La Venida del Espíritu Santo",
+          "image": "glorious_3_pentecost_1.jpg",
+          "meditations": [
+            "Espíritu Santo, ven: enciéndeme por dentro.",
+            "Señor, dame valentía para ser testigo.",
+            "Que hable de ti con naturalidad y alegría.",
+            "Espíritu Santo, ordena mi mente y mi corazón.",
+            "Madre nuestra, haz de mí un instrumento dócil de Dios.",
+            "Ven, Espíritu Santo, llena mi corazón.",
+            "Espíritu Santo, dame tus dones: sabiduría y fortaleza.",
+            "María, Esposa del Espíritu Santo, ruega por mí."
+          ],
+          "images": [
+            "glorious_3_pentecost_1.jpg",
+            "glorious_3_pentecost_opt4.jpg",
+            "glorious_3_pentecost_opt5.jpg",
+            "glorious_3_pentecost_2.jpg",
+            "glorious_3_pentecost_opt1.jpg"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "La Asunción de María",
+          "image": "glorious_4_assumption_1.jpg",
+          "meditations": [
+            "María, llévame cerca de Jesús.",
+            "Madre nuestra, guarda mi corazón puro y alegre.",
+            "Que viva con la dignidad de hijo de Dios.",
+            "María, enséñame la fidelidad silenciosa.",
+            "Señor, dame amor a ti: sin medida.",
+            "María, elevada al Cielo, llévame hacia lo alto.",
+            "Madre nuestra, espérame en el Cielo.",
+            "María, que cuide mi cuerpo: es templo de Dios."
+          ],
+          "images": [
+            "glorious_4_assumption_opt6.jpg",
+            "glorious_4_assumption_1.jpg",
+            "glorious_4_assumption_opt1.jpg",
+            "glorious_4_assumption_opt4.jpg",
+            "glorious_4_assumption_opt5.jpg"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "La Coronación de María",
+          "image": "glorious_5_coronation_1.jpg",
+          "meditations": [
+            "María, Reina, me consagro a ti.",
+            "Madre nuestra, gobierna mi corazón: para Jesús.",
+            "Que sea fiel en las cosas pequeñas, con amor.",
+            "María, dame pureza de intención y alegría.",
+            "Señor, llévame al Cielo: de la mano de María.",
+            "Dios te salve, Reina y Madre de misericordia.",
+            "María, Reina de la paz, reina en mi familia.",
+            "Madre nuestra, que te ame como Jesús te ama."
+          ],
+          "images": [
+            "glorious_5_coronation_1.jpg",
+            "glorious_5_coronation_opt3.jpg",
+            "glorious_5_coronation_opt2.jpg",
+            "glorious_5_coronation_2.jpg",
+            "glorious_5_coronation_opt1.jpg"
+          ]
+        }
+      ]
+    }
+  ]
+}

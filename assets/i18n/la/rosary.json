@@ -1,0 +1,493 @@
+{
+  "sets": [
+    {
+      "id": "joyful",
+      "title": "Mysteria Gaudiosa",
+      "short_title": "Gaudiosa",
+      "mysteries": [
+        {
+          "number": 1,
+          "name": "Annuntiatio",
+          "image": "joyful_1_annunciation_1.jpg",
+          "meditations": [
+            "Iesu, da ut in rebus parvis tibi «fiat» dicam, cum gaudio.",
+            "Maria, fac cor meum voluntati Dei promptum, sine condicione.",
+            "Domine, da ut bene et in pace laborem, quia tecum nihil est inane.",
+            "Mater nostra, doce me incipere et iterum incipere: hodie, nunc.",
+            "Iesu, cresce in me: tu crescas, ego minuar.",
+            "Maria, gratia plena, doce me audire.",
+            "Domine, ecce adsum: fiat mihi voluntas tua.",
+            "Iesu, da ut verbum tuum in corde servem."
+          ],
+          "images": [
+            "joyful_1_annunciation_1.jpg",
+            "joyful_1_annunciation_opt2.jpg",
+            "joyful_1_annunciation_opt4.jpg",
+            "joyful_1_annunciation_opt1.jpg",
+            "joyful_1_annunciation_opt5.jpg",
+            "joyful_1_annunciation_2.jpg"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "Visitatio",
+          "image": "joyful_2_visitation_1.jpg",
+          "meditations": [
+            "Maria, da ut cum festinatione serviam, nullis excusationibus.",
+            "Iesu, da ut praesentiam tuam ad alios simpliciter afferam.",
+            "Domine, me ipsum e medio tolle: fac me instrumentum tuum.",
+            "Mater nostra, da mihi cor magnum et ad opera promptum.",
+            "Iesu, da ut vitam cotidianam caritate operosa sanctificem.",
+            "Maria, anima quoque mea magnificet Dominum.",
+            "Iesu, da ut praesentiam tuam in aliis agnoscam.",
+            "Mater nostra, da mihi gaudium Iesum ferendi egentibus."
+          ],
+          "images": [
+            "joyful_2_visitation_2.jpg",
+            "joyful_2_visitation_opt2.jpg",
+            "joyful_2_visitation_opt5.jpg",
+            "joyful_2_visitation_1.jpg",
+            "joyful_2_visitation_opt1.jpg",
+            "joyful_2_visitation_opt3.jpg",
+            "joyful_2_visitation_opt4.jpg"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "Nativitas Iesu",
+          "image": "joyful_3_nativity_1.jpg",
+          "meditations": [
+            "Iesu Infans, fac cor meum simplex et verax.",
+            "Domine, da ut te in silentio inveniam, sine strepitu interiore.",
+            "Maria, adiuva me ut paupertatem cordis diligam: a rebus solutus et laetus.",
+            "Iesu, sit domus mea locus pacis et praesentiae Dei.",
+            "Deus meus, ne umquam assuescam miraculo amoris tui.",
+            "Iesu Infans, veni et nascere in corde meo.",
+            "Ioseph, doce me Iesum et Mariam custodire.",
+            "Gloria in excelsis Deo, et pax in domo mea."
+          ],
+          "images": [
+            "joyful_3_nativity_1.jpg",
+            "joyful_3_nativity_2.jpg",
+            "joyful_3_nativity_opt2.jpg",
+            "joyful_3_nativity_opt3.jpg",
+            "joyful_3_nativity_opt5.jpg",
+            "joyful_3_nativity_opt4.jpg"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "Praesentatio Iesu in Templo",
+          "image": "joyful_4_presentation_1.jpg",
+          "meditations": [
+            "Domine, suscipe vitam meam: tua est, sine exceptione.",
+            "Maria, doce me cum pace oboedire, etiam cum non omnia intellego.",
+            "Iesu, da ut officium meum cotidianum cum amore adimpleam.",
+            "Mater nostra, fac me fidelem: firmum in parvis.",
+            "Domine, da mihi puritatem intentionis: propter te solum, tecum solo.",
+            "Iesu, lumen gentium, illumina gressus meos.",
+            "Maria, da ut dolores meos tuis coniungam.",
+            "Domine, da ut in te sperem sicut Simeon et Anna."
+          ],
+          "images": [
+            "joyful_4_presentation_1.jpg",
+            "joyful_4_presentation_opt1.jpg",
+            "joyful_4_presentation_opt3.jpg",
+            "joyful_4_presentation_opt4.jpg",
+            "joyful_4_presentation_opt5.jpg",
+            "joyful_4_presentation_opt2.jpg",
+            "joyful_4_presentation_2.jpg"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "Inventio Iesu in Templo",
+          "image": "joyful_5_finding_1.jpg",
+          "meditations": [
+            "Iesu, da ut te vere quaeram, cum perseverantia.",
+            "Domine, cum evagor, reduc me ad te cum suavitate.",
+            "Maria, rege vitam meam interiorem: orationem simplicem et assiduam.",
+            "Iesu, da ut ea quae Patris sunt cum gaudio et ordine diligam.",
+            "Domine, da ut tempus tecum «perdere» sciam: nihil melius impenditur.",
+            "Iesu, ne umquam te per peccatum amittam.",
+            "Maria, cum te quaesiero, ostende mihi Filium tuum.",
+            "Domine, da ut proficiam sapientia et gratia."
+          ],
+          "images": [
+            "joyful_5_finding_2.jpg",
+            "joyful_5_finding_opt4.jpg",
+            "joyful_5_finding_opt1.jpg",
+            "joyful_5_finding_opt2.jpg",
+            "joyful_5_finding_opt3.jpg",
+            "joyful_5_finding_1.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luminous",
+      "title": "Mysteria Luminosa",
+      "short_title": "Luminosa",
+      "mysteries": [
+        {
+          "number": 1,
+          "name": "Baptismus in Iordane",
+          "image": "luminous_1_baptism_1.jpg",
+          "meditations": [
+            "Pater, in memoriam mihi revoca quis sim: filius tuus dilectus.",
+            "Iesu, purifica intentiones meas et intuitum meum.",
+            "Spiritus Sancte, dirige consilia mea: cum luce et fortitudine.",
+            "Domine, da ut in labore meo christiana dignitate vivam.",
+            "Mater nostra, duc me ad Iesum: semper.",
+            "Iesu, da ut gratiam baptismatis mei vivam.",
+            "Spiritus Sancte, descende super me sicut super Iesum.",
+            "Domine, lava me iterum: totus tuus esse volo."
+          ],
+          "images": [
+            "luminous_1_baptism_opt1.jpg",
+            "luminous_1_baptism_opt3.jpg",
+            "luminous_1_baptism_opt4.jpg",
+            "luminous_1_baptism_2.jpg",
+            "luminous_1_baptism_opt5.jpg",
+            "luminous_1_baptism_1.jpg"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "Nuptiae Canenses",
+          "image": "luminous_2_cana_1.jpg",
+          "meditations": [
+            "Maria, necessitates meas Iesu propone, sine timore.",
+            "Domine, muta aquam meam in vinum: consuetudinem in amorem.",
+            "Iesu, confido: «Quodcumque dixerit vobis, facite».",
+            "Mater nostra, doce me cum gaudio oboedire.",
+            "Domine, ne querar, sed iterum incipiam.",
+            "Iesu, benedic familias et eos qui se diligunt.",
+            "Maria, aspice quid domui meae desit.",
+            "Domine, serva bonum vinum usque ad finem."
+          ],
+          "images": [
+            "luminous_2_cana_1.jpg",
+            "luminous_2_cana_opt2.jpg",
+            "luminous_2_cana_2.jpg",
+            "luminous_2_cana_opt1.jpg",
+            "luminous_2_cana_opt4.jpg",
+            "luminous_2_cana_opt5.jpg",
+            "luminous_2_cana_opt3.jpg"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "Regni Dei proclamatio",
+          "image": "luminous_3_kingdom_1.jpg",
+          "meditations": [
+            "Iesu, da ut hodie convertar: nulla mora.",
+            "Domine, fac me simplicem: fidem sine ambagibus.",
+            "Regnum tuum in rebus cotidianis cum gaudio afferam.",
+            "Iesu, da mihi esuriem sanctitatis, non fictam.",
+            "Mater nostra, adiuva me ut lux sim inter eos cum quibus vivo.",
+            "Iesu, da ut primum regnum tuum quaeram.",
+            "Domine, da mihi cor pauperis et parvuli.",
+            "Iesu, ignosce mihi: credo in misericordiam tuam."
+          ],
+          "images": [
+            "luminous_3_kingdom_opt6.jpg",
+            "luminous_3_kingdom_1.jpg",
+            "luminous_3_kingdom_opt1.jpg",
+            "luminous_3_kingdom_opt2.jpg",
+            "luminous_3_kingdom_opt3.jpg",
+            "luminous_3_kingdom_opt4.jpg",
+            "luminous_3_kingdom_2.jpg"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "Transfiguratio",
+          "image": "luminous_4_transfiguration_1.jpg",
+          "meditations": [
+            "Iesu, sine me te aspicere: et intus mutari.",
+            "Domine, confirma fidem meam cum crux advenerit.",
+            "Vocem tuam audiam et oboediam, in pace.",
+            "Christe, transfigura laborem meum: fiat oratio.",
+            "Maria, sustine fidelitatem meam: hodie et semper.",
+            "Domine, bonum est nos hic esse tecum.",
+            "Iesu, ostende mihi faciem tuam.",
+            "Pater, da ut Filium tuum dilectum audiam."
+          ],
+          "images": [
+            "luminous_4_transfiguration_opt3.jpg",
+            "luminous_4_transfiguration_opt5.jpg",
+            "luminous_4_transfiguration_1.jpg",
+            "luminous_4_transfiguration_opt1.jpg",
+            "luminous_4_transfiguration_opt2.jpg",
+            "luminous_4_transfiguration_2.jpg"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "Eucharistiae institutio",
+          "image": "luminous_5_eucharist_1.jpg",
+          "meditations": [
+            "Iesu in Eucharistia praesens, mane mecum.",
+            "Domine, auge in me famem tui.",
+            "Te suscipiam anima munda et corde ardenti.",
+            "Iesu, doce me diligere sicut tu diligis: in finem.",
+            "Mater nostra, duc me ad Missam: cum desiderio et gratiarum actione.",
+            "Iesu, credo te hic adesse.",
+            "Domine, non sum dignus: sed tantum dic verbo.",
+            "Iesu, fac me tabernaculum vivum."
+          ],
+          "images": [
+            "luminous_5_eucharist_1.jpg",
+            "luminous_5_eucharist_opt1.jpg",
+            "luminous_5_eucharist_opt4.jpg",
+            "luminous_5_eucharist_2.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorrowful",
+      "title": "Mysteria Dolorosa",
+      "short_title": "Dolorosa",
+      "mysteries": [
+        {
+          "number": 1,
+          "name": "Agonia Iesu in horto",
+          "image": "sorrowful_1_agony_1.jpg",
+          "meditations": [
+            "Iesu, da ut voluntatem Patris cum pace accipiam.",
+            "Domine, in angustiis meis fac me firmum.",
+            "Vigilem et orem, nec fugiam.",
+            "Iesu, da mihi fortitudinem ut dicam: «Fiat».",
+            "Mater nostra, tene manum meam cum tremo.",
+            "Pater, non mea voluntas, sed tua fiat.",
+            "Iesu, ne te solum relinquam.",
+            "Domine, da mihi robur cum oratio difficilis est."
+          ],
+          "images": [
+            "sorrowful_1_agony_2.jpg",
+            "sorrowful_1_agony_opt3.jpg",
+            "sorrowful_1_agony_opt4.jpg",
+            "sorrowful_1_agony_1.jpg",
+            "sorrowful_1_agony_opt1.jpg",
+            "sorrowful_1_agony_opt5.jpg",
+            "sorrowful_1_agony_opt2.jpg"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "Flagellatio",
+          "image": "sorrowful_2_scourging_1.jpg",
+          "meditations": [
+            "Domine, livore tuo sana me.",
+            "Iesu, da mihi temperantiam: cor mundum et forte.",
+            "Paenitens sim et laetus: sine ostentatione.",
+            "Domine, da ut pigritiam amore vincam.",
+            "Mater nostra, adiuva me humiliter iterum incipere.",
+            "Iesu, per vulnera tua sana mea.",
+            "Domine, da ut lassitudinem corporis offeram.",
+            "Iesu, da mihi puritatem: corpus et animam tibi."
+          ],
+          "images": [
+            "sorrowful_2_scourging_opt2.jpg",
+            "sorrowful_2_scourging_opt3.jpg",
+            "sorrowful_2_scourging_2.jpg",
+            "sorrowful_2_scourging_1.jpg",
+            "sorrowful_2_scourging_opt4.jpg",
+            "sorrowful_2_scourging_opt1.jpg",
+            "sorrowful_2_scourging_opt5.jpg"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "Coronatio spinis",
+          "image": "sorrowful_3_thorns_1.jpg",
+          "meditations": [
+            "Iesu, Rex humiliate, regna in me.",
+            "Domine, doce me tacere et amare.",
+            "Ne plausum quaeram, sed solam fidelitatem.",
+            "Iesu, da mihi humilitatem et gaudium.",
+            "Mater nostra, libera me a vanitate quae pacem mihi eripit.",
+            "Iesu, da ut propter amorem oblivisci patiar.",
+            "Domine, custodi me a detractione et irrisione.",
+            "Iesu, Rex spinis coronate, te eligo."
+          ],
+          "images": [
+            "sorrowful_3_thorns_opt3.jpg",
+            "sorrowful_3_thorns_1.jpg",
+            "sorrowful_3_thorns_opt1.jpg",
+            "sorrowful_3_thorns_opt2.jpg",
+            "sorrowful_3_thorns_opt4.jpg",
+            "sorrowful_3_thorns_opt5.jpg",
+            "sorrowful_3_thorns_2.jpg"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "Baiulatio Crucis",
+          "image": "sorrowful_4_cross_opt1.jpg",
+          "meditations": [
+            "Domine, adiuva me crucem meam cum amore portare.",
+            "Iesu, ne querar, sed offeram.",
+            "Constans sim, etiam defessus.",
+            "Iesu, da mihi patientiam cum aliis et mecum ipso.",
+            "Mater nostra, doce me viam crucis amare.",
+            "Iesu, da ut sim Cyrenaeus tuus.",
+            "Domine, cum cecidero, adiuva me surgere.",
+            "Maria, occurre mihi in via."
+          ],
+          "images": [
+            "sorrowful_4_cross_opt5.jpg",
+            "sorrowful_4_cross_opt3.jpg",
+            "sorrowful_4_cross_opt1.jpg",
+            "sorrowful_4_cross_opt2.jpg",
+            "sorrowful_4_cross_opt4.jpg"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "Crucifixio et mors Iesu",
+          "image": "sorrowful_5_crucifixion_1.jpg",
+          "meditations": [
+            "Iesu crucifixe, adoro te et amo te.",
+            "Domine, ignosce mihi: et doce me ignoscere.",
+            "Iesu, da ut te usque in finem amem.",
+            "Grato animo vivam: tu pro me mortuus es.",
+            "Mater nostra, statue me iuxta Crucem, fidelem et in pace.",
+            "Pater, in manus tuas commendo spiritum meum.",
+            "Iesu, memento mei in regno tuo.",
+            "Maria, ecce filius tuus: suscipe me."
+          ],
+          "images": [
+            "sorrowful_5_crucifixion_1.jpg",
+            "sorrowful_5_crucifixion_opt3.jpg",
+            "sorrowful_5_crucifixion_opt4.jpg",
+            "sorrowful_5_crucifixion_opt1.jpg",
+            "sorrowful_5_crucifixion_opt2.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glorious",
+      "title": "Mysteria Gloriosa",
+      "short_title": "Gloriosa",
+      "mysteries": [
+        {
+          "number": 1,
+          "name": "Resurrectio",
+          "image": "glorious_1_resurrection_1.jpg",
+          "meditations": [
+            "Christe, qui resurrexisti, renova spem meam.",
+            "Domine, da mihi verum gaudium: tuum.",
+            "Iesu, fac ut forti animo iterum incipiam.",
+            "Vivam tamquam qui resurrexit: sine timore.",
+            "Mater nostra, doce me intus subridere: Deus vicit.",
+            "Iesu vivens, ambula mecum sicut in Emmaus.",
+            "Domine, ne quaeram viventem cum mortuis.",
+            "Alleluia: Christus mortem et peccatum vicit."
+          ],
+          "images": [
+            "glorious_1_resurrection_1.jpg",
+            "glorious_1_resurrection_opt2.jpg",
+            "glorious_1_resurrection_2.jpg",
+            "glorious_1_resurrection_opt1.jpg",
+            "glorious_1_resurrection_opt5.jpg",
+            "glorious_1_resurrection_opt3.jpg",
+            "glorious_1_resurrection_opt4.jpg"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "Ascensio",
+          "image": "glorious_2_ascension_1.jpg",
+          "meditations": [
+            "Domine, Caelum semper ante oculos habeam.",
+            "Iesu, auge fidem meam in res invisibiles.",
+            "Hic bene laborem, quae sursum sunt cogitans.",
+            "Domine, da mihi audaciam ut te vita mea annuntiem.",
+            "Mater nostra, custodi cor meum: firmum, laetum, fidele.",
+            "Iesu, tu mecum es omnibus diebus.",
+            "Domine, ne stem aspiciens in caelum.",
+            "Iesu, para mihi locum apud te."
+          ],
+          "images": [
+            "glorious_2_ascension_opt6.jpg",
+            "glorious_2_ascension_2.jpg",
+            "glorious_2_ascension_opt1.jpg",
+            "glorious_2_ascension_opt4.jpg",
+            "glorious_2_ascension_1.jpg",
+            "glorious_2_ascension_opt2.jpg"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "Descensus Spiritus Sancti",
+          "image": "glorious_3_pentecost_1.jpg",
+          "meditations": [
+            "Veni, Sancte Spiritus: accende me intus.",
+            "Domine, da mihi fortitudinem ut testis tuus sim.",
+            "De te loquar simpliciter et cum gaudio.",
+            "Spiritus Sancte, ordina mentem meam et cor meum.",
+            "Mater nostra, fac me docile Dei instrumentum.",
+            "Veni, Sancte Spiritus, reple cor meum.",
+            "Spiritus Sancte, da mihi dona tua: sapientiam et fortitudinem.",
+            "Maria, Sponsa Spiritus Sancti, ora pro me."
+          ],
+          "images": [
+            "glorious_3_pentecost_1.jpg",
+            "glorious_3_pentecost_opt4.jpg",
+            "glorious_3_pentecost_opt5.jpg",
+            "glorious_3_pentecost_2.jpg",
+            "glorious_3_pentecost_opt1.jpg"
+          ]
+        },
+        {
+          "number": 4,
+          "name": "Assumptio Beatae Mariae Virginis",
+          "image": "glorious_4_assumption_1.jpg",
+          "meditations": [
+            "Maria, duc me prope Iesum.",
+            "Mater nostra, custodi cor meum purum et laetum.",
+            "Vivam cum dignitate filii Dei.",
+            "Maria, doce me fidelitatem silentem.",
+            "Domine, da mihi amorem tui: sine mensura.",
+            "Maria, in caelum assumpta, trahe me sursum.",
+            "Mater nostra, exspecta me in caelo.",
+            "Maria, da ut corpus meum curem: templum Dei est."
+          ],
+          "images": [
+            "glorious_4_assumption_opt6.jpg",
+            "glorious_4_assumption_1.jpg",
+            "glorious_4_assumption_opt1.jpg",
+            "glorious_4_assumption_opt4.jpg",
+            "glorious_4_assumption_opt5.jpg"
+          ]
+        },
+        {
+          "number": 5,
+          "name": "Coronatio Beatae Mariae Virginis",
+          "image": "glorious_5_coronation_1.jpg",
+          "meditations": [
+            "Maria, Regina, tibi me consecro.",
+            "Mater nostra, rege cor meum: ad Iesum.",
+            "Fidelis sim in parvis, cum amore.",
+            "Maria, da mihi puritatem intentionis et gaudium.",
+            "Domine, perduc me ad Caelum: per manum Mariae.",
+            "Salve, Regina, Mater misericordiae.",
+            "Maria, Regina pacis, regna in familia mea.",
+            "Mater nostra, da ut te amem sicut Iesus te amat."
+          ],
+          "images": [
+            "glorious_5_coronation_1.jpg",
+            "glorious_5_coronation_opt3.jpg",
+            "glorious_5_coronation_opt2.jpg",
+            "glorious_5_coronation_2.jpg",
+            "glorious_5_coronation_opt1.jpg"
+          ]
+        }
+      ]
+    }
+  ]
+}

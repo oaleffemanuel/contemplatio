@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../l10n/strings.dart';
 import '../data/content_repository.dart';
 import '../data/models.dart';
 import '../widgets/cards.dart';
@@ -42,23 +43,26 @@ class _RosarySetsScreenState extends State<RosarySetsScreen> {
             controller: widget.scrollController,
             padding: EdgeInsets.fromLTRB(20, 16, 20, bottom + 12),
             children: [
-              Text('Mistérios', style: LumenType.title(34)),
+              Text(S.of(context).mysteries, style: LumenType.title(34)),
               const SizedBox(height: 4),
               Text(
-                'Contemple a vida de Cristo com os olhos de Maria.',
+                S.of(context).mysteriesSubtitle,
                 style: LumenType.caption.copyWith(fontSize: 14),
               ),
               const SizedBox(height: 18),
               ListCard(
                 image: 'luminous_4_transfiguration_1.jpg',
-                title: 'Contemplar os mistérios',
-                subtitle: 'Guia a partir da Rosarium Virginis Mariae',
+                title: S.of(context).contemplateMysteries,
+                subtitle: S.of(context).guideSubtitle,
                 onTap: () => GuideScreen.open(context, widget.repository),
               ),
               for (final set in sets) ...[
                 SectionLabel(
                   set.title,
-                  trailing: set.id == todayId ? const TagBadge('hoje') : null,
+                  trailing:
+                      set.id == todayId
+                          ? TagBadge(S.of(context).todayTag)
+                          : null,
                 ),
                 _SetBanner(
                   set: set,
@@ -129,7 +133,10 @@ class _SetBanner extends StatelessWidget {
                           ),
                         ),
                         const SizedBox(height: 4),
-                        Text(daysForSet(set.id), style: LumenType.caption),
+                        Text(
+                          S.of(context).daysForSet(set.id),
+                          style: LumenType.caption,
+                        ),
                       ],
                     ),
                   ),

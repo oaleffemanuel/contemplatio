@@ -4,6 +4,9 @@ import 'package:fluentui_system_icons/fluentui_system_icons.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../app/theme.dart';
+import '../l10n/strings.dart';
+import '../widgets/coach_overlay.dart';
+import '../widgets/language_notice.dart';
 import '../widgets/readable_width.dart';
 import '../data/content_repository.dart';
 import '../data/lumen_settings.dart';
@@ -65,10 +68,13 @@ class _ViaSacraScreenState extends State<ViaSacraScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text('Via Sacra', style: LumenType.title(34)),
+                      Text(
+                        S.of(context).tabViaSacra,
+                        style: LumenType.title(34),
+                      ),
                       const SizedBox(height: 4),
                       Text(
-                        'Acompanhar Jesus até o Calvário, estação por estação.',
+                        S.of(context).viaSacraSubtitle,
                         style: LumenType.caption.copyWith(fontSize: 14),
                       ),
                     ],
@@ -129,6 +135,7 @@ class _FeatureCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final last = LumenScope.of(context).lastStation(collection.id);
+    final done = LumenScope.of(context).viaCompleted(collection.id);
     return GestureDetector(
       onTap: () => _openCollection(context, collection),
       child: ClipRRect(
@@ -138,11 +145,7 @@ class _FeatureCard extends StatelessWidget {
           child: Stack(
             fit: StackFit.expand,
             children: [
-              SacredImage(
-                file: image,
-                alignment: const Alignment(0, -0.2),
-                shade: ImageShade.none,
-              ),
+              SacredImage(file: image, shade: ImageShade.none),
               DecoratedBox(
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
@@ -173,9 +176,11 @@ class _FeatureCard extends StatelessWidget {
                     ),
                     const SizedBox(height: 4),
                     Text(
-                      last > 0
-                          ? 'Continuar na ${romanNumeral(last + 1)} estação'
-                          : '14 estações',
+                      done
+                          ? '✓ ${S.of(context).viaDone}'
+                          : last != null
+                          ? S.of(context).continueAt(romanNumeral(last + 1))
+                          : S.of(context).fourteenStations,
                       style: LumenType.caption.copyWith(
                         color: LumenColors.onHeroMuted,
                       ),
@@ -209,7 +214,7 @@ class _AnthologySection extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('COLETÂNEA', style: LumenType.section),
+                Text(S.of(context).anthology, style: LumenType.section),
                 const SizedBox(height: 8),
                 Text(anthology.title, style: LumenType.title(28)),
                 const SizedBox(height: 2),
@@ -218,7 +223,7 @@ class _AnthologySection extends StatelessWidget {
                   runSpacing: 2,
                   children: [
                     Text(
-                      'org. ${anthology.organizer}',
+                      S.of(context).organizedBy(anthology.organizer),
                       style: LumenType.caption,
                     ),
                     if (anthology.instagram != null) ...[
@@ -256,7 +261,7 @@ class _AnthologySection extends StatelessWidget {
                 final c = collections[i];
                 return _PortraitCard(
                   title: c.author,
-                  subtitle: 'Via Sacra',
+                  subtitle: S.of(context).tabViaSacra,
                   image:
                       'viacrucis_${((i * 3) % 14 + 1).toString().padLeft(2, '0')}.jpg',
                   onTap: () => _openCollection(context, c),
@@ -350,10 +355,10 @@ class _ReadingsCard extends StatelessWidget {
           children: [
             Icon(FluentIcons.book_open_24_regular, color: LumenColors.accent),
             const Spacer(),
-            Text('Prefácio e leituras', style: LumenType.title(22)),
+            Text(S.of(context).prefaceAndReadings, style: LumenType.title(22)),
             const SizedBox(height: 6),
             Text(
-              '${anthology.readings.length + 1} textos para preparar a alma',
+              S.of(context).textsToPrepare(anthology.readings.length + 1),
               style: LumenType.caption,
             ),
           ],
@@ -374,7 +379,7 @@ class _CompactCard extends StatelessWidget {
       padding: const EdgeInsets.only(top: 10),
       child: ListCard(
         image: 'viacrucis_12.jpg',
-        title: 'Via Sacra breve',
+        title: collection.title,
         subtitle: collection.author,
         onTap: () => _openCollection(context, collection),
       ),
@@ -388,19 +393,38 @@ class CollectionScreen extends StatelessWidget {
 
   final ViaSacraCollection collection;
 
-  void _open(BuildContext context, int page) {
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder:
-            (_) => StationReader(collection: collection, initialPage: page),
+  void _open(BuildContext context, int page) =>
+      openReader(context, collection, page);
+
+  /// Opens the reader at [page] with a fade: a slide route would let the
+  /// iOS edge swipe close the reader instead of going back one station.
+  static Future<void> openReader(
+    BuildContext context,
+    ViaSacraCollection collection,
+    int page,
+  ) {
+    return Navigator.of(context).push(
+      PageRouteBuilder<void>(
+        transitionDuration: const Duration(milliseconds: 320),
+        pageBuilder:
+            (_, _, _) =>
+                StationReader(collection: collection, initialPage: page),
+        transitionsBuilder:
+            (_, a, _, child) => FadeTransition(opacity: a, child: child),
       ),
     );
   }
+
+  /// Page of the reader where [collection] continues (the opening prayer,
+  /// when there is one, is page 0).
+  static int resumePage(ViaSacraCollection collection, int? last) =>
+      last == null ? 0 : last + (collection.intro.isNotEmpty ? 1 : 0);
 
   @override
   Widget build(BuildContext context) {
     final settings = LumenScope.of(context);
     final last = settings.lastStation(collection.id);
+    final done = settings.viaCompleted(collection.id);
     final hasIntro = collection.intro.isNotEmpty;
     final offset = hasIntro ? 1 : 0;
     final height = MediaQuery.sizeOf(context).height;
@@ -448,6 +472,12 @@ class CollectionScreen extends StatelessWidget {
             ),
             SliverToBoxAdapter(
               child: Padding(
+                padding: const EdgeInsets.fromLTRB(20, 4, 20, 0),
+                child: LanguageNotice(contentLanguage: collection.language),
+              ),
+            ),
+            SliverToBoxAdapter(
+              child: Padding(
                 padding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
                 child: Row(
                   children: [
@@ -456,13 +486,17 @@ class CollectionScreen extends StatelessWidget {
                         expand: true,
                         icon: FluentIcons.play_24_filled,
                         onPressed:
-                            () => _open(context, last > 0 ? last + offset : 0),
+                            () => _open(context, resumePage(collection, last)),
                         label:
-                            last > 0
-                                ? 'Continuar · ${romanNumeral(last + 1)} estação'
+                            done && last == null
+                                ? S.of(context).prayAgain
+                                : last != null
+                                ? S
+                                    .of(context)
+                                    .continueDot(romanNumeral(last + 1))
                                 : (hasIntro
-                                    ? 'Começar pela oração inicial'
-                                    : 'Começar'),
+                                    ? S.of(context).startWithOpeningPrayer
+                                    : S.of(context).start),
                       ),
                     ),
                   ],
@@ -521,7 +555,7 @@ class CollectionScreen extends StatelessWidget {
                                 ],
                               ),
                             ),
-                            if (i == last && last > 0)
+                            if (i == last)
                               Positioned(
                                 top: 10,
                                 right: 10,
@@ -570,27 +604,27 @@ class _StationReaderState extends State<StationReader> {
   );
   late int _page = widget.initialPage;
 
-  List<_ReaderPage> get _all {
+  List<_ReaderPage> _all(S s) {
     final c = widget.collection;
     return [
       if (c.intro.isNotEmpty)
         _ReaderPage(
-          eyebrow: 'ORAÇÃO INICIAL',
+          eyebrow: s.openingPrayer,
           title: c.author,
           image: c.stations.first.image,
           paragraphs: c.intro,
         ),
-      for (final s in c.stations)
+      for (final st in c.stations)
         _ReaderPage(
-          eyebrow: '${romanNumeral(s.number)} ESTAÇÃO',
-          title: s.title,
-          image: s.image,
-          paragraphs: s.paragraphs,
-          stationIndex: s.number - 1,
+          eyebrow: s.stationEyebrow(romanNumeral(st.number)),
+          title: st.title,
+          image: st.image,
+          paragraphs: st.paragraphs,
+          stationIndex: st.number - 1,
         ),
       if (c.closing.isNotEmpty)
         _ReaderPage(
-          eyebrow: 'ORAÇÃO FINAL',
+          eyebrow: s.closingPrayer,
           title: c.author,
           image: c.stations.last.image,
           paragraphs: c.closing,
@@ -599,15 +633,91 @@ class _StationReaderState extends State<StationReader> {
   }
 
   @override
+  void initState() {
+    super.initState();
+    // The page it opens on counts as read too (onPageChanged only fires on
+    // a swipe).
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _record(widget.initialPage, _all(S.of(context)));
+    });
+  }
+
+  /// Keeps where the person is; reaching the end marks it done, not
+  /// "to continue".
+  void _record(int i, List<_ReaderPage> pages) {
+    final settings = LumenScope.of(context);
+    final id = widget.collection.id;
+    final station = pages[i].stationIndex;
+    if (i == pages.length - 1) {
+      settings.setLastStation(id, null);
+      settings.setViaCompleted(id, true);
+    } else if (station != null) {
+      settings.setLastStation(id, station);
+      settings.setViaCompleted(id, false);
+    }
+  }
+
+  @override
   void dispose() {
     _pages.dispose();
     super.dispose();
   }
 
+  /// First-use tutorial step; null when not showing.
+  int? _coach;
+  bool _coachChecked = false;
+
+  List<CoachStep> _coachList(S s) => [
+    CoachStep(
+      text: s.tutorialStationSwipe,
+      gesture: CoachGesture.swipeLeft,
+      at: const Alignment(0, -0.35),
+      cardAt: const Alignment(0, 0.1),
+    ),
+    CoachStep(
+      text: s.tutorialStationTap,
+      at: const Alignment(0, -0.45),
+      cardAt: const Alignment(0, 0.25),
+    ),
+    CoachStep(
+      text: s.tutorialStationPull,
+      gesture: CoachGesture.swipeUp,
+      at: const Alignment(0, 0.35),
+      cardAt: const Alignment(0, -0.35),
+    ),
+    CoachStep(
+      text: s.tutorialDone,
+      gesture: CoachGesture.none,
+      cardAt: const Alignment(0, -0.2),
+    ),
+  ];
+
+  void _coachDid(int from) {
+    if (_coach == from) setState(() => _coach = from + 1);
+  }
+
+  void _coachNext() {
+    final next = (_coach ?? 0) + 1;
+    if (next >= 4) return _coachEnd();
+    setState(() => _coach = next);
+  }
+
+  void _coachEnd() {
+    LumenScope.of(context).setTutorialSeen('via', true);
+    setState(() => _coach = null);
+  }
+
   @override
   Widget build(BuildContext context) {
-    final pages = _all;
+    final s = S.of(context);
+    final pages = _all(s);
     final settings = LumenScope.of(context);
+    if (!_coachChecked) {
+      _coachChecked = true;
+      if (!settings.tutorialSeen('via')) _coach = 0;
+    }
+    // The versicle goes in the language of the texts.
+    final versicle = S.forCode(widget.collection.language).versicle;
     return Scaffold(
       backgroundColor: LumenColors.ink,
       body: Stack(
@@ -617,15 +727,18 @@ class _StationReaderState extends State<StationReader> {
             itemCount: pages.length,
             onPageChanged: (i) {
               HapticFeedback.selectionClick();
-              final station = pages[i].stationIndex;
-              if (station != null) {
-                settings.setLastStation(widget.collection.id, station);
-              }
+              _record(i, pages);
               setState(() => _page = i);
+              _coachDid(0);
             },
             itemBuilder:
                 (context, i) => _ReaderPageView(
                   page: pages[i],
+                  versicle: versicle,
+                  showNotice: i == 0,
+                  language: widget.collection.language,
+                  onToggled: () => _coachDid(1),
+                  onExpanded: () => _coachDid(2),
                   scale: settings.textScale,
                   jaculatorias: widget.collection.kind == 'jaculatorias',
                   addVersicle:
@@ -677,10 +790,44 @@ class _StationReaderState extends State<StationReader> {
                     ),
                   ),
                   const SizedBox(width: 8),
+                  if (_page == pages.length - 1)
+                    Glass(
+                      radius: 20,
+                      tint: 0.4,
+                      child: TextButton.icon(
+                        key: const ValueKey('via-finish'),
+                        onPressed: () {
+                          settings.setLastStation(widget.collection.id, null);
+                          settings.setViaCompleted(widget.collection.id, true);
+                          Navigator.of(context).pop();
+                        },
+                        icon: Icon(
+                          Icons.check_rounded,
+                          size: 18,
+                          color: LumenColors.gold,
+                        ),
+                        label: Text(
+                          s.finish,
+                          style: LumenType.imageCaption.copyWith(
+                            color: LumenColors.onImage,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                    ),
                 ],
               ),
             ),
           ),
+          if (_coach != null)
+            Positioned.fill(
+              child: CoachOverlay(
+                steps: _coachList(s),
+                index: _coach!,
+                onNext: _coachNext,
+                onSkip: _coachEnd,
+              ),
+            ),
         ],
       ),
     );
@@ -709,8 +856,20 @@ class _ReaderPageView extends StatefulWidget {
     required this.scale,
     required this.jaculatorias,
     required this.addVersicle,
+    required this.versicle,
+    required this.language,
+    required this.showNotice,
+    required this.onToggled,
+    required this.onExpanded,
   });
 
+  final String versicle;
+
+  /// Language of the texts, for the "only in Portuguese" line.
+  final String language;
+  final bool showNotice;
+  final VoidCallback onToggled;
+  final VoidCallback onExpanded;
   final _ReaderPage page;
   final double scale;
   final bool jaculatorias;
@@ -725,6 +884,15 @@ class _ReaderPageViewState extends State<_ReaderPageView> {
   static const _min = 0.16, _initial = 0.42, _max = 0.94;
 
   @override
+  void initState() {
+    super.initState();
+    // Pulling the text up is the last gesture the tutorial teaches.
+    _sheet.addListener(() {
+      if (_sheet.isAttached && _sheet.size > 0.7) widget.onExpanded();
+    });
+  }
+
+  @override
   void dispose() {
     _sheet.dispose();
     super.dispose();
@@ -734,6 +902,7 @@ class _ReaderPageViewState extends State<_ReaderPageView> {
   void _toggle() {
     if (!_sheet.isAttached) return;
     final target = _sheet.size > _min + 0.05 ? _min : _initial;
+    widget.onToggled();
     _sheet.animateTo(
       target,
       duration: const Duration(milliseconds: 380),
@@ -743,22 +912,48 @@ class _ReaderPageViewState extends State<_ReaderPageView> {
 
   @override
   Widget build(BuildContext context) {
+    final width = MediaQuery.sizeOf(context).width;
+    final side = width > 728 ? (width - 680) / 2 : 24.0;
     final paragraphs = [
-      if (widget.addVersicle)
-        '℣ Nós vos adoramos, ó Cristo, e vos bendizemos.\n'
-            '℟ Porque pela vossa santa Cruz remistes o mundo.',
+      if (widget.addVersicle) widget.versicle,
       ...widget.page.paragraphs,
     ];
+    // The station text first; the numbered points of meditation apart,
+    // under their own heading.
+    final firstPoint = paragraphs.indexWhere(PrayerText.isPoint);
+    if (firstPoint > 0) {
+      paragraphs.insert(firstPoint, '# ${S.of(context).meditationPoints}');
+    }
     return Stack(
       fit: StackFit.expand,
       children: [
-        GestureDetector(
-          onTap: _toggle,
-          child: SacredImage(
-            file: widget.page.image,
-            drift: true,
-            shade: ImageShade.none,
-          ),
+        // The painting fills only the part above the sheet (plus the rounded
+        // corner), so Christ is never hidden under the text; it grows as the
+        // sheet is lowered and is framed again on its focus point.
+        LayoutBuilder(
+          builder:
+              (context, box) => ListenableBuilder(
+                listenable: _sheet,
+                builder: (context, child) {
+                  final extent = _sheet.isAttached ? _sheet.size : _initial;
+                  final height = (box.maxHeight * (1 - extent) + 28).clamp(
+                    0.0,
+                    box.maxHeight,
+                  );
+                  return Align(
+                    alignment: Alignment.topCenter,
+                    child: SizedBox(height: height, child: child),
+                  );
+                },
+                child: GestureDetector(
+                  onTap: _toggle,
+                  child: SacredImage(
+                    file: widget.page.image,
+                    drift: true,
+                    shade: ImageShade.none,
+                  ),
+                ),
+              ),
         ),
         IgnorePointer(
           child: DecoratedBox(
@@ -794,10 +989,11 @@ class _ReaderPageViewState extends State<_ReaderPageView> {
                 ),
                 child: ListView(
                   controller: scroll,
+                  // On iPad the lines keep a readable length.
                   padding: EdgeInsets.fromLTRB(
-                    24,
+                    side,
                     12,
-                    24,
+                    side,
                     MediaQuery.paddingOf(context).bottom + 32,
                   ),
                   children: [
@@ -824,6 +1020,8 @@ class _ReaderPageViewState extends State<_ReaderPageView> {
                       style: LumenType.title(30 * widget.scale),
                     ),
                     const SizedBox(height: 20),
+                    if (widget.showNotice)
+                      LanguageNotice(contentLanguage: widget.language),
                     PrayerText(
                       paragraphs: paragraphs,
                       scale: widget.scale,
@@ -869,7 +1067,7 @@ class AnthologyReadingsScreen extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      i == 0 ? 'PREFÁCIO' : 'LEITURA $i',
+                      i == 0 ? S.of(context).preface : S.of(context).reading(i),
                       style: LumenType.eyebrow(LumenColors.gold),
                     ),
                     const SizedBox(height: 4),

@@ -5,6 +5,8 @@ import '../app/theme.dart';
 import '../data/content_repository.dart';
 import '../data/lumen_settings.dart';
 import '../data/models.dart';
+import '../l10n/strings.dart';
+import '../widgets/coach_overlay.dart';
 import '../widgets/glass.dart';
 import '../widgets/sacred_image.dart';
 
@@ -61,13 +63,102 @@ class RosaryScreen extends StatefulWidget {
 class _RosaryScreenState extends State<RosaryScreen> {
   late final Future<(List<MysterySet>, Map<String, ArtworkCredit>)> _data =
       _load();
-  final PageController _pages = PageController();
-  String? _setId;
-  int _mystery = 0;
 
-  /// Image shown for each mystery, so coming back keeps your place.
+  /// All twenty mysteries in one endless strip (Gozosos → Luminosos →
+  /// Dolorosos → Gloriosos → Gozosos…), so swiping past the fifth mystery
+  /// goes straight on to the next set.
+  List<(MysterySet, int)> _flat = const [];
+  PageController? _pages;
+
+  /// Raw page of the strip; [_index] maps it to [_flat].
+  int _page = 0;
+  static const _loops = 1000;
+
+  int get _index => _flat.isEmpty ? 0 : _page % _flat.length;
+  String? get _setId => _flat.isEmpty ? null : _flat[_index].$1.id;
+  int get _mystery => _flat.isEmpty ? 0 : _flat[_index].$2;
+
+  /// Image shown for each mystery (by strip index), so coming back keeps
+  /// your place.
   final Map<int, int> _imageByMystery = {};
+
+  void _setUp(List<MysterySet> sets, String startSetId) {
+    _flat = [
+      for (final set in sets)
+        for (var i = 0; i < set.mysteries.length; i++) (set, i),
+    ];
+    final start = _flat.indexWhere((e) => e.$1.id == startSetId);
+    _page = _flat.length * _loops + (start < 0 ? 0 : start);
+    _pages = PageController(initialPage: _page);
+  }
+
   bool _immersive = false;
+
+  /// Current step of the first-use tutorial; null when not showing.
+  int? _coach;
+  bool _coachChecked = false;
+  final _changeKey = GlobalKey();
+  final _thumbsKey = GlobalKey();
+
+  static const _coachSteps = 6;
+
+  List<CoachStep> _coachList(S s) => [
+    CoachStep(
+      text: s.tutorialNextWork,
+      at: const Alignment(0.7, -0.3),
+      cardAt: const Alignment(0, 0.2),
+    ),
+    CoachStep(
+      text: s.tutorialThumbnails,
+      target: _thumbsKey,
+      at: const Alignment(-0.6, 0.78),
+      cardAt: const Alignment(0, -0.2),
+    ),
+    CoachStep(
+      text: s.tutorialNextMystery,
+      gesture: CoachGesture.swipeLeft,
+      at: const Alignment(0, -0.25),
+      cardAt: const Alignment(0, 0.2),
+    ),
+    CoachStep(
+      text: s.tutorialChangeMysteries,
+      target: _changeKey,
+      cardAt: const Alignment(0, -0.05),
+    ),
+    CoachStep(
+      text: s.tutorialImmersive,
+      at: const Alignment(0, -0.35),
+      cardAt: const Alignment(0, 0.45),
+    ),
+    CoachStep(
+      text: s.tutorialDone,
+      gesture: CoachGesture.none,
+      cardAt: const Alignment(0, 0.1),
+    ),
+  ];
+
+  /// Moves on when the person does what step [from] asked.
+  void _coachDid(int from) {
+    if (_coach == from) _coachTo(from + 1);
+  }
+
+  void _coachNext() {
+    final next = (_coach ?? 0) + 1;
+    if (next >= _coachSteps) return _coachEnd();
+    _coachTo(next);
+  }
+
+  /// Steps that point at the thumbnails or "Trocar mistérios" need the
+  /// words on screen.
+  void _coachTo(int step) => setState(() {
+    _coach = step;
+    if (step < _coachSteps - 1 && step != 4) _immersive = false;
+  });
+
+  void _coachEnd() {
+    LumenScope.of(context).setTutorialSeen('rosary', true);
+    setState(() => _coach = null);
+  }
 
   Future<(List<MysterySet>, Map<String, ArtworkCredit>)> _load() async => (
     await widget.repository.mysterySets(),
@@ -79,42 +170,42 @@ class _RosaryScreenState extends State<RosaryScreen> {
 
   @override
   void dispose() {
-    _pages.dispose();
+    _pages?.dispose();
     super.dispose();
   }
 
   void _selectSet(String id) {
     if (id == _setId) return;
     LumenScope.of(context).chooseSet(id, _today);
-    setState(() {
-      _setId = id;
-      _mystery = 0;
-      _imageByMystery.clear();
-    });
-    if (_pages.hasClients) _pages.jumpToPage(0);
+    final start = _flat.indexWhere((e) => e.$1.id == id);
+    if (start < 0) return;
+    final target = _page - _index + start;
+    setState(() => _page = target);
+    _pages?.jumpToPage(target);
   }
 
   void _step(MysterySet set, int delta) {
     final images = set.mysteries[_mystery].images;
-    final current = _imageByMystery[_mystery] ?? 0;
+    final current = _imageByMystery[_index] ?? 0;
     final next = current + delta;
     if (next >= 0 && next < images.length) {
       HapticFeedback.selectionClick();
-      setState(() => _imageByMystery[_mystery] = next);
+      setState(() => _imageByMystery[_index] = next);
+      if (delta > 0) _coachDid(0);
       return;
     }
-    // Past the last work, move on to the next mystery (and back).
-    final target = _mystery + (delta > 0 ? 1 : -1);
-    if (target >= 0 && target < set.mysteries.length) {
-      _pages.animateToPage(
-        target,
-        duration: const Duration(milliseconds: 480),
-        curve: Curves.easeInOutCubic,
-      );
-    }
+    // Past the last work, move on to the next mystery (and back), also
+    // across sets.
+    if (delta > 0) _coachDid(0);
+    _pages?.animateToPage(
+      _page + (delta > 0 ? 1 : -1),
+      duration: const Duration(milliseconds: 480),
+      curve: Curves.easeInOutCubic,
+    );
   }
 
   Future<void> _openSetPicker(List<MysterySet> sets) async {
+    _coachDid(3);
     final chosen = await showModalBottomSheet<String>(
       context: context,
       backgroundColor: Colors.transparent,
@@ -135,177 +226,186 @@ class _RosaryScreenState extends State<RosaryScreen> {
 
   Widget _build(BuildContext context) {
     final settings = LumenScope.of(context);
-    return Scaffold(
-      backgroundColor: LumenColors.imageInk,
-      body: FutureBuilder(
-        future: _data,
-        builder: (context, snapshot) {
-          final data = snapshot.data;
-          if (data == null) return const SizedBox.expand();
-          final (sets, credits) = data;
-          _setId ??=
-              widget.initialSetId ??
-              settings.chosenSetFor(_today) ??
-              _todaySetId;
-          final set = sets.firstWhere(
-            (s) => s.id == _setId,
-            orElse: () => sets.first,
-          );
-          final accent = LumenColors.accentFor(set.id);
-          final mystery = set.mysteries[_mystery];
-          final imageIndex = _imageByMystery[_mystery] ?? 0;
+    final s = S.of(context);
+    if (!_coachChecked) {
+      _coachChecked = true;
+      if (!settings.tutorialSeen('rosary')) _coach = 0;
+    }
+    // Back (Android) first brings the words back, then closes.
+    return PopScope(
+      canPop: !_immersive,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) setState(() => _immersive = false);
+      },
+      child: Scaffold(
+        backgroundColor: LumenColors.imageInk,
+        body: FutureBuilder(
+          future: _data,
+          builder: (context, snapshot) {
+            final data = snapshot.data;
+            if (data == null) return const SizedBox.expand();
+            final (sets, credits) = data;
+            if (_pages == null) {
+              _setUp(
+                sets,
+                widget.initialSetId ??
+                    settings.chosenSetFor(_today) ??
+                    _todaySetId,
+              );
+            }
+            final set = _flat[_index].$1;
+            final accent = LumenColors.accentFor(set.id);
+            final mystery = set.mysteries[_mystery];
+            final imageIndex = _imageByMystery[_index] ?? 0;
 
-          return Stack(
-            children: [
-              PageView.builder(
-                controller: _pages,
-                itemCount: set.mysteries.length,
-                onPageChanged: (i) => setState(() => _mystery = i),
-                itemBuilder:
-                    (context, i) => _MysteryPage(
-                      key: ValueKey('${set.id}-$i'),
-                      setId: set.id,
+            return Stack(
+              children: [
+                PageView.builder(
+                  controller: _pages,
+                  onPageChanged: (raw) {
+                    final before = _setId;
+                    setState(() => _page = raw);
+                    if (_setId != before) {
+                      settings.chooseSet(_setId!, _today);
+                    }
+                    _coachDid(2);
+                  },
+                  itemBuilder: (context, raw) {
+                    final i = raw % _flat.length;
+                    final (pageSet, m) = _flat[i];
+                    return _MysteryPage(
+                      key: ValueKey('${pageSet.id}-$m'),
+                      setId: pageSet.id,
                       onSelectImage: (img) {
                         HapticFeedback.selectionClick();
                         setState(() => _imageByMystery[i] = img);
+                        _coachDid(1);
                       },
-                      mystery: set.mysteries[i],
+                      thumbsKey: raw == _page ? _thumbsKey : null,
+                      mystery: pageSet.mysteries[m],
                       imageIndex: _imageByMystery[i] ?? 0,
                       credits: credits,
-                      accent: accent,
+                      accent: LumenColors.accentFor(pageSet.id),
                       immersive: _immersive,
-                    ),
-              ),
-              // Tap zones: left/right edges step through the works, the
-              // middle hides or shows the words. Horizontal drags still
-              // reach the PageView underneath.
-              Positioned(
-                left: 0,
-                right: 0,
-                top: 0,
-                bottom: MediaQuery.sizeOf(context).height * 0.42,
-                child: Row(
-                  children: [
-                    Expanded(
-                      flex: 3,
-                      child: GestureDetector(
-                        behavior: HitTestBehavior.translucent,
-                        onTap: () => _step(set, -1),
-                      ),
-                    ),
-                    Expanded(
-                      flex: 4,
-                      child: GestureDetector(
-                        behavior: HitTestBehavior.translucent,
-                        onTap: () => setState(() => _immersive = !_immersive),
-                      ),
-                    ),
-                    Expanded(
-                      flex: 3,
-                      child: GestureDetector(
-                        behavior: HitTestBehavior.translucent,
-                        onTap: () => _step(set, 1),
-                      ),
-                    ),
-                  ],
+                      onZone: (zone) {
+                        if (zone != 0) return _step(_flat[i].$1, zone);
+                        setState(() => _immersive = !_immersive);
+                        _coachDid(4);
+                      },
+                    );
+                  },
                 ),
-              ),
-              if (!_immersive && mystery.images.length > 1)
-                for (final left in [true, false])
-                  Positioned(
-                    left: left ? 4 : null,
-                    right: left ? null : 4,
-                    top: MediaQuery.sizeOf(context).height * 0.3,
-                    child: IgnorePointer(
-                      child: Icon(
-                        left
-                            ? Icons.chevron_left_rounded
-                            : Icons.chevron_right_rounded,
-                        size: 34,
-                        color: LumenColors.onImage.withValues(alpha: 0.35),
+                if (!_immersive && mystery.images.length > 1)
+                  for (final left in [true, false])
+                    Positioned(
+                      left: left ? 4 : null,
+                      right: left ? null : 4,
+                      top: MediaQuery.sizeOf(context).height * 0.3,
+                      child: IgnorePointer(
+                        child: Icon(
+                          left
+                              ? Icons.chevron_left_rounded
+                              : Icons.chevron_right_rounded,
+                          size: 34,
+                          color: LumenColors.onImage.withValues(alpha: 0.35),
+                        ),
                       ),
                     ),
-                  ),
-              SafeArea(
-                bottom: false,
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Row(
-                        children: [
-                          Glass(
-                            radius: 20,
-                            tint: 0.35,
-                            child: IconButton(
-                              onPressed: () => Navigator.of(context).pop(),
-                              icon: const Icon(
-                                Icons.close_rounded,
-                                size: 20,
-                                color: LumenColors.onImage,
+                SafeArea(
+                  bottom: false,
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          children: [
+                            Glass(
+                              radius: 20,
+                              tint: 0.35,
+                              child: IconButton(
+                                onPressed: () => Navigator.of(context).pop(),
+                                icon: const Icon(
+                                  Icons.close_rounded,
+                                  size: 20,
+                                  color: LumenColors.onImage,
+                                ),
+                              ),
+                            ),
+                            const SizedBox(width: 14),
+                            Expanded(
+                              child: _StoryProgress(
+                                count: mystery.images.length,
+                                index: imageIndex,
+                                color: accent,
+                              ),
+                            ),
+                          ],
+                        ),
+                        AnimatedOpacity(
+                          duration: const Duration(milliseconds: 260),
+                          opacity: _immersive ? 0 : 1,
+                          child: IgnorePointer(
+                            ignoring: _immersive,
+                            child: Padding(
+                              padding: const EdgeInsets.fromLTRB(6, 18, 6, 0),
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    s.mysteryOf(
+                                      _mystery + 1,
+                                      set.mysteries.length,
+                                      set.title,
+                                    ),
+                                    style: LumenType.eyebrow(
+                                      LumenColors.onImage.withValues(
+                                        alpha: 0.75,
+                                      ),
+                                    ),
+                                  ),
+                                  const SizedBox(height: 4),
+                                  GestureDetector(
+                                    key: _changeKey,
+                                    onTap: () => _openSetPicker(sets),
+                                    child: Row(
+                                      mainAxisSize: MainAxisSize.min,
+                                      children: [
+                                        Text(
+                                          s.changeMysteries,
+                                          style: LumenType.imageCaption
+                                              .copyWith(color: accent),
+                                        ),
+                                        Icon(
+                                          Icons.keyboard_arrow_down_rounded,
+                                          color: accent,
+                                          size: 18,
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ],
                               ),
                             ),
                           ),
-                          const SizedBox(width: 14),
-                          Expanded(
-                            child: _StoryProgress(
-                              count: mystery.images.length,
-                              index: imageIndex,
-                              color: accent,
-                            ),
-                          ),
-                        ],
-                      ),
-                      AnimatedOpacity(
-                        duration: const Duration(milliseconds: 260),
-                        opacity: _immersive ? 0 : 1,
-                        child: IgnorePointer(
-                          ignoring: _immersive,
-                          child: Padding(
-                            padding: const EdgeInsets.fromLTRB(6, 18, 6, 0),
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  '${_mystery + 1} DE ${set.mysteries.length}'
-                                  ' · ${set.title.toUpperCase()}',
-                                  style: LumenType.eyebrow(
-                                    LumenColors.onImage.withValues(alpha: 0.75),
-                                  ),
-                                ),
-                                const SizedBox(height: 4),
-                                GestureDetector(
-                                  onTap: () => _openSetPicker(sets),
-                                  child: Row(
-                                    mainAxisSize: MainAxisSize.min,
-                                    children: [
-                                      Text(
-                                        'Trocar mistérios',
-                                        style: LumenType.imageCaption.copyWith(
-                                          color: accent,
-                                        ),
-                                      ),
-                                      Icon(
-                                        Icons.keyboard_arrow_down_rounded,
-                                        color: accent,
-                                        size: 18,
-                                      ),
-                                    ],
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ),
                         ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
                 ),
-              ),
-            ],
-          );
-        },
+                if (_coach != null)
+                  Positioned.fill(
+                    child: CoachOverlay(
+                      steps: _coachList(s),
+                      index: _coach!,
+                      onNext: _coachNext,
+                      onSkip: _coachEnd,
+                    ),
+                  ),
+              ],
+            );
+          },
+        ),
       ),
     );
   }
@@ -321,8 +421,12 @@ class _MysteryPage extends StatefulWidget {
     required this.credits,
     required this.accent,
     required this.immersive,
+    required this.onZone,
+    this.thumbsKey,
   });
 
+  /// Lets the tutorial point at the thumbnails of the page on screen.
+  final GlobalKey? thumbsKey;
   final String setId;
   final Mystery mystery;
   final int imageIndex;
@@ -330,6 +434,9 @@ class _MysteryPage extends StatefulWidget {
   final Map<String, ArtworkCredit> credits;
   final Color accent;
   final bool immersive;
+
+  /// Tap on the painting: -1 left edge, 0 middle, 1 right edge.
+  final ValueChanged<int> onZone;
 
   @override
   State<_MysteryPage> createState() => _MysteryPageState();
@@ -367,14 +474,26 @@ class _MysteryPageState extends State<_MysteryPage> {
     return Stack(
       fit: StackFit.expand,
       children: [
-        AnimatedSwitcher(
-          duration: const Duration(milliseconds: 700),
-          switchInCurve: Curves.easeOut,
-          child: SacredImage(
-            key: ValueKey('$file-${widget.immersive}'),
-            file: file,
-            drift: true,
-            shade: widget.immersive ? ImageShade.none : ImageShade.bottom,
+        // Tap zones sit under the words, so the jaculatória and thumbnails
+        // keep their own taps; with the words hidden the whole screen
+        // responds. Left/right edges step through the works, the middle
+        // hides or shows the words.
+        GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTapUp: (d) {
+            final x = d.localPosition.dx / context.size!.width;
+            widget.onZone(x < .3 ? -1 : (x > .7 ? 1 : 0));
+          },
+          child: AnimatedSwitcher(
+            duration: const Duration(milliseconds: 700),
+            switchInCurve: Curves.easeOut,
+            child: SacredImage(
+              key: ValueKey('$file-${widget.immersive}'),
+              file: file,
+              drift: true,
+              frameWide: true,
+              shade: widget.immersive ? ImageShade.none : ImageShade.bottom,
+            ),
           ),
         ),
         AnimatedOpacity(
@@ -394,7 +513,7 @@ class _MysteryPageState extends State<_MysteryPage> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    '${mystery.number}º MISTÉRIO',
+                    S.of(context).mysteryEyebrow(mystery.number),
                     style: LumenType.eyebrow(accent),
                   ),
                   const SizedBox(height: 8),
@@ -441,10 +560,13 @@ class _MysteryPageState extends State<_MysteryPage> {
                                   ),
                                 ),
                               const SizedBox(width: 6),
-                              Text(
-                                'toque para outra jaculatória',
-                                style: LumenType.imageCaption.copyWith(
-                                  fontSize: 11,
+                              Flexible(
+                                child: Text(
+                                  S.of(context).tapForAnotherJaculatory,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: LumenType.imageCaption.copyWith(
+                                    fontSize: 11,
+                                  ),
                                 ),
                               ),
                             ],
@@ -456,6 +578,7 @@ class _MysteryPageState extends State<_MysteryPage> {
                   if (images.length > 1) ...[
                     const SizedBox(height: 18),
                     SizedBox(
+                      key: widget.thumbsKey,
                       height: 56,
                       child: ListView.separated(
                         scrollDirection: Axis.horizontal,
@@ -591,7 +714,7 @@ class _SetPicker extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.only(left: 4, bottom: 14),
             child: Text(
-              'Mistérios',
+              S.of(context).mysteries,
               style: LumenType.title(28, color: LumenColors.onImage),
             ),
           ),
@@ -663,7 +786,7 @@ class _SetCard extends StatelessWidget {
                         borderRadius: BorderRadius.circular(8),
                       ),
                       child: Text(
-                        'HOJE',
+                        S.of(context).today,
                         style: LumenType.eyebrow(
                           Colors.white,
                         ).copyWith(fontSize: 9.5, letterSpacing: 1),
@@ -675,7 +798,10 @@ class _SetCard extends StatelessWidget {
                     style: LumenType.title(26, color: LumenColors.onImage),
                   ),
                   const SizedBox(height: 2),
-                  Text(daysForSet(set.id), style: LumenType.imageCaption),
+                  Text(
+                    S.of(context).daysForSet(set.id),
+                    style: LumenType.imageCaption,
+                  ),
                 ],
               ),
             ),

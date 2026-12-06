@@ -1,6 +1,9 @@
 /// Content models, loaded from `assets/data/*.json`.
 library;
 
+/// Added by the repository to each loaded file: the language of its texts.
+const contentLanguageKey = '_language';
+
 final class Mystery {
   const Mystery({
     required this.number,
@@ -61,18 +64,20 @@ final class MysterySet {
     required this.id,
     required this.title,
     required this.mysteries,
-  });
+    String? shortTitle,
+  }) : shortTitle = shortTitle ?? title;
 
   final String id;
   final String title;
   final List<Mystery> mysteries;
 
   /// "Mistérios Gloriosos" → "Gloriosos".
-  String get shortTitle => title.replaceFirst('Mistérios ', '');
+  final String shortTitle;
 
   factory MysterySet.fromJson(Map<String, dynamic> json) => MysterySet(
     id: json['id'] as String,
     title: json['title'] as String,
+    shortTitle: json['short_title'] as String?,
     mysteries: [
       for (final m in json['mysteries'] as List)
         Mystery.fromJson(m as Map<String, dynamic>),
@@ -114,12 +119,16 @@ final class ViaSacraCollection {
     this.closing = const [],
     this.source,
     this.sourceUrl,
+    this.language = 'pt',
   });
 
   final String id;
   final String title;
   final String author;
   final int order;
+
+  /// Language of the texts: a translation, or Portuguese as a fallback.
+  final String language;
 
   /// `meditacao` (long texts) or `jaculatorias` (one short prayer per line).
   final String kind;
@@ -152,6 +161,7 @@ final class ViaSacraCollection {
       closing: strings('closing'),
       source: (source == null || source.isEmpty) ? null : source,
       sourceUrl: json['source_url'] as String?,
+      language: json[contentLanguageKey] as String? ?? 'pt',
       stations: [
         for (final s in json['stations'] as List)
           Station.fromJson(s as Map<String, dynamic>),
@@ -167,18 +177,21 @@ final class Article {
     required this.author,
     required this.paragraphs,
     this.sourceUrl,
+    this.language = 'pt',
   });
 
   final String title;
   final String author;
   final List<String> paragraphs;
   final String? sourceUrl;
+  final String language;
 
   factory Article.fromJson(Map<String, dynamic> json) => Article(
     title: json['title'] as String,
     author: json['author'] as String? ?? '',
     paragraphs: (json['paragraphs'] as List).cast<String>(),
     sourceUrl: json['source_url'] as String?,
+    language: json[contentLanguageKey] as String? ?? 'pt',
   );
 }
 
@@ -207,10 +220,16 @@ final class ViaSacraAnthology {
         title: json['title'] as String,
         organizer: json['organizer'] as String,
         instagram: json['instagram'] as String?,
-        preface: Article.fromJson(json['preface'] as Map<String, dynamic>),
+        preface: Article.fromJson({
+          ...json['preface'] as Map<String, dynamic>,
+          contentLanguageKey: json[contentLanguageKey],
+        }),
         readings: [
           for (final r in json['readings'] as List)
-            Article.fromJson(r as Map<String, dynamic>),
+            Article.fromJson({
+              ...r as Map<String, dynamic>,
+              contentLanguageKey: json[contentLanguageKey],
+            }),
         ],
       );
 }
@@ -244,7 +263,10 @@ final class SaintWork {
     required this.author,
     required this.description,
     required this.entries,
+    this.language = 'pt',
   });
+
+  final String language;
 
   final String id;
   final String title;
@@ -257,6 +279,7 @@ final class SaintWork {
     title: json['title'] as String,
     author: json['author'] as String,
     description: json['description'] as String? ?? '',
+    language: json[contentLanguageKey] as String? ?? 'pt',
     entries: [
       for (final e in json['entries'] as List)
         SaintEntry.fromJson(e as Map<String, dynamic>),
@@ -267,14 +290,6 @@ final class SaintWork {
 /// Traditional weekday distribution (St John Paul II, Rosarium Virginis
 /// Mariae 38): Mon/Sat joyful, Tue/Fri sorrowful, Thu luminous,
 /// Wed/Sun glorious.
-/// Days on which each set is prayed, for display.
-String daysForSet(String setId) => switch (setId) {
-  'joyful' => 'Segunda e sábado',
-  'sorrowful' => 'Terça e sexta',
-  'luminous' => 'Quinta-feira',
-  _ => 'Quarta e domingo',
-};
-
 String mysterySetForWeekday(int weekday) => switch (weekday) {
   DateTime.monday || DateTime.saturday => 'joyful',
   DateTime.tuesday || DateTime.friday => 'sorrowful',

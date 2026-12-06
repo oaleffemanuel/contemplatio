@@ -3,6 +3,7 @@ import 'package:fluentui_system_icons/fluentui_system_icons.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../app/theme.dart';
+import '../l10n/strings.dart';
 import '../widgets/readable_width.dart';
 import '../data/content_repository.dart';
 import '../data/lumen_settings.dart';
@@ -58,7 +59,7 @@ class GuideScreen extends StatelessWidget {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
-                                'GUIA',
+                                S.of(context).guideEyebrow,
                                 style: LumenType.eyebrow(
                                   LumenColors.onHeroMuted,
                                 ),
@@ -98,7 +99,7 @@ class GuideScreen extends StatelessWidget {
                       if (guide.sourceUrl != null) ...[
                         const SizedBox(height: 12),
                         LumenButton(
-                          label: 'Ler a carta completa',
+                          label: S.of(context).readFullLetter,
                           icon: FluentIcons.open_24_regular,
                           style: LumenButtonStyle.secondary,
                           expand: true,

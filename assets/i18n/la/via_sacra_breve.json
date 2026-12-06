@@ -1,0 +1,163 @@
+{
+  "id": "breve",
+  "title": "Via Crucis brevis",
+  "author": "Orationes iaculatoriae ad singulas stationes",
+  "order": 40,
+  "kind": "jaculatorias",
+  "stations": [
+    {
+      "number": 1,
+      "title": "Iesus morte damnatur",
+      "image": "viacrucis_01.jpg",
+      "paragraphs": [
+        "Iesu, cum non intellegor, id propter amorem tui accipio.",
+        "Domine, libera me a iudicio praecipiti.",
+        "Voluntatem tuam aliorum plausui praeferam.",
+        "Mater nostra, doce me silentium quod amat."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Iesus crucem baiulat",
+      "image": "viacrucis_02.jpg",
+      "paragraphs": [
+        "Domine, adiuva me ut crucem meam hodiernam amplectar.",
+        "Iesu, ne querar, sed offeram.",
+        "Da mihi constantiam in difficultatibus.",
+        "Crux mea sit via unionis tecum."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Iesus primum cadit",
+      "image": "viacrucis_03.jpg",
+      "paragraphs": [
+        "Iesu, da mihi humilitatem ut infirmitatem meam accipiam.",
+        "Domine, erige me cum defecero.",
+        "Ne animum despondeam, sed iterum incipiam.",
+        "Mater nostra, tene manum meam in lassitudine."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Iesus Matri suae occurrit",
+      "image": "viacrucis_04.jpg",
+      "paragraphs": [
+        "Maria, consolare me in doloribus meis.",
+        "Iesu, da ut te in vultu patientium inveniam.",
+        "Mater nostra, doce me fidelitatem in dolore.",
+        "Domine, da ut praesentia mea alios levet."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Simon Cyrenaeus Iesum adiuvat crucem portare",
+      "image": "viacrucis_05.jpg",
+      "paragraphs": [
+        "Iesu, fac me promptum ad proximum adiuvandum.",
+        "Domine, da ut cum gaudio et sine querela serviam.",
+        "Praesentiam tuam in egentibus agnoscam.",
+        "Mater nostra, dilata cor meum ad caritatem."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Veronica faciem Iesu abstergit",
+      "image": "viacrucis_06.jpg",
+      "paragraphs": [
+        "Iesu, imprime vultum tuum in anima mea.",
+        "Domine, da mihi fortitudinem ut coram omnibus fidelis sim.",
+        "Gestus habeam puritatis et consolationis.",
+        "Mater nostra, custodi oculos meos ad ea quae sursum sunt."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Iesus iterum cadit",
+      "image": "viacrucis_07.jpg",
+      "paragraphs": [
+        "Iesu, ignosce mihi quod in easdem culpas relabor.",
+        "Domine, da mihi vires ad perseverandum.",
+        "Ne mihi confidam, sed gratiae tuae.",
+        "Mater nostra, adiuva me ut cito resurgam."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Iesus mulieres consolatur",
+      "image": "viacrucis_08.jpg",
+      "paragraphs": [
+        "Iesu, da mihi cor quod dolore aliorum moveatur.",
+        "Domine, da ut peccata mea defleam, non vanas querimonias.",
+        "Verba spei habeam.",
+        "Mater nostra, doce me in veritate consolari."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Iesus tertio cadit",
+      "image": "viacrucis_09.jpg",
+      "paragraphs": [
+        "Iesu, per extremum casum tuum, da mihi fortitudinem usque ad finem.",
+        "Domine, ne umquam sanctitatem deseram.",
+        "Me totum misericordiae tuae tradam.",
+        "Mater nostra, esto fortitudo mea in hora novissima."
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Iesus vestibus spoliatur",
+      "image": "viacrucis_10.jpg",
+      "paragraphs": [
+        "Iesu, solve cor meum a bonis terrenis.",
+        "Domine, da mihi puritatem et simplicitatem.",
+        "Nihil mihi retineam, omnia tibi.",
+        "Mater nostra, indue me gratia Dei."
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Iesus cruci affigitur",
+      "image": "viacrucis_11.jpg",
+      "paragraphs": [
+        "Iesu, affige cor meum cordi tuo in cruce.",
+        "Domine, dolores propter amorem tui accipio.",
+        "Ne alios verbis meis laedam.",
+        "Mater nostra, doce me plene ignoscere."
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Iesus in cruce moritur",
+      "image": "viacrucis_12.jpg",
+      "paragraphs": [
+        "Iesu, morior mundo, vivo tibi.",
+        "Domine, in manus tuas commendo spiritum meum.",
+        "Consummatum est: dilexisti me usque in finem.",
+        "Mater nostra, statue me iuxta fidelem dolorem tuum."
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Iesus de cruce deponitur",
+      "image": "viacrucis_13.jpg",
+      "paragraphs": [
+        "Maria, suscipe me in sinu tuo materno.",
+        "Iesu, da ut te in Eucharistia cum amore suscipiam.",
+        "Mater nostra, doce me sinceram pietatem.",
+        "Domine, praepara cor meum ut sepulcrum tuum fiat."
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Iesus in sepulcro ponitur",
+      "image": "viacrucis_14.jpg",
+      "paragraphs": [
+        "Iesu, da ut Resurrectionem cum spe exspectem.",
+        "Domine, sit vita mea interior requies tua.",
+        "Educ me e sepulcro peccati et tepidae consuetudinis.",
+        "Mater nostra, custodi fidem meam in silentio."
+      ]
+    }
+  ]
+}

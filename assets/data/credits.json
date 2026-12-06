@@ -207,22 +207,6 @@
     "license": "Public domain (pd)",
     "source": "https://commons.wikimedia.org/wiki/File:Titian_-_Christ_crowned_with_Thorns_-_Louvre.jpg"
   },
-  "sorrowful_4_cross_1.jpg": {
-    "title": "Christ Carrying the Cross",
-    "artist": "El Greco",
-    "year": "1590-1595",
-    "location": "see Commons page",
-    "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:El_Greco_-_Christ_Carrying_the_Cross_-_Google_Art_Project.jpg"
-  },
-  "sorrowful_4_cross_2.jpg": {
-    "title": "Christ Carrying the Cross",
-    "artist": "El Greco",
-    "year": "c. 1577-1587",
-    "location": "Metropolitan Museum of Art, New York",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Christ_Carrying_the_Cross_MET_DT714.jpg"
-  },
   "sorrowful_5_crucifixion_1.jpg": {
     "title": "Christ Crucified",
     "artist": "Diego Velázquez",
@@ -287,14 +271,6 @@
     "license": "Public domain (pd)",
     "source": "https://commons.wikimedia.org/wiki/File:Guido_Reni_-_Die_Himmelfahrt_Mariae_-_446_-_Bavarian_State_Painting_Collections.jpg"
   },
-  "glorious_4_assumption_2.jpg": {
-    "title": "The Assumption of the Virgin",
-    "artist": "Bartolomé Esteban Murillo",
-    "year": "1670s-1680",
-    "location": "see Commons page",
-    "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Bartolome_Murillo_-_Assumption_of_the_Virgin.jpg"
-  },
   "glorious_5_coronation_1.jpg": {
     "title": "The Coronation of the Virgin",
     "artist": "Diego Velázquez",
@@ -312,116 +288,116 @@
     "source": "https://commons.wikimedia.org/wiki/File:The_Coronation_of_the_Virgin_MET_DT11343.jpg"
   },
   "viacrucis_01.jpg": {
-    "title": "Via Crucis - Station I, Jesus Condemmed to Death, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station I",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_I,_Jesus_Condemmed_to_Death,_ca._1749_(CH_18328435).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_01.jpg"
   },
   "viacrucis_02.jpg": {
-    "title": "Via Crucis - Station II, He takes the Cross on His Shoulders, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station II",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_II,_He_takes_the_Cross_on_His_Shoulders,_ca._1749_(CH_18328437).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_02.jpg"
   },
   "viacrucis_03.jpg": {
-    "title": "Via Crucis - Station III, He Falls Beneath the Cross the First Time, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station III",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_III,_He_Falls_Beneath_the_Cross_the_First_Time,_ca._1749_(CH_18328441).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_03.jpg"
   },
   "viacrucis_04.jpg": {
-    "title": "Via Crucis - Station IV, He Meets His Mother, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station IV",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_IV,_He_Meets_His_Mother,_ca._1749_(CH_18328443).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_04.jpg"
   },
   "viacrucis_05.jpg": {
-    "title": "Via Crucis - Station V, Simon of Cyrene Helps Him to Carry the Cross, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station V",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_V,_Simon_of_Cyrene_Helps_Him_to_Carry_the_Cross,_ca._1749_(CH_18328445).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_05.jpg"
   },
   "viacrucis_06.jpg": {
-    "title": "Via Crucis - Station VI, Saint Veronica Wipes His Face with a Veil, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station VI",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_VI,_Saint_Veronica_Wipes_His_Face_with_a_Veil,_ca._1749_(CH_18328447).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_06.jpg"
   },
   "viacrucis_07.jpg": {
-    "title": "Via Crucis - Station VII, He falls Beneath the Cross the Second Time, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station VII",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_VII,_He_falls_Beneath_the_Cross_the_Second_Time,_ca._1749_(CH_18328451).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_07.jpg"
   },
   "viacrucis_08.jpg": {
-    "title": "Via Crucis - Station VIII, He Consoles the Weeping Women, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station VIII",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_VIII,_He_Consoles_the_Weeping_Women,_ca._1749_(CH_18328455).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_08.jpg"
   },
   "viacrucis_09.jpg": {
-    "title": "Via Crucis - Station IX, He Falls Beneath the Cross the Third Time, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station IX",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_IX,_He_Falls_Beneath_the_Cross_the_Third_Time,_ca._1749_(CH_18328457).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_09.jpg"
   },
   "viacrucis_10.jpg": {
-    "title": "Via Crucis - Station X, Jesus Despoiled, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station X",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_X,_Jesus_Despoiled,_ca._1749_(CH_18328459).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_10.jpg"
   },
   "viacrucis_11.jpg": {
-    "title": "Via Crucis - Station XI, Jesus is Nailed to the Cross, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station XI",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_XI,_Jesus_is_Nailed_to_the_Cross,_ca._1749_(CH_18328463).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_11.jpg"
   },
   "viacrucis_12.jpg": {
-    "title": "Via Crucis - Station XII, The Crucifixion, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station XII",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_XII,_The_Crucifixion,_ca._1749_(CH_18328465).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_12.jpg"
   },
   "viacrucis_13.jpg": {
-    "title": "Via Crucis - Station XIII, The Deposition, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station XIII",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_XIII,_The_Deposition,_ca._1749_(CH_18328467).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_13.jpg"
   },
   "viacrucis_14.jpg": {
-    "title": "Via Crucis - Station XIV, The Entombment, ca. 1749",
-    "artist": "Giovanni Domenico Tiepolo",
-    "year": "c. 1749",
-    "location": "Cooper Hewitt, Smithsonian Design Museum, New York",
+    "title": "Stations of the Cross – Station XIV",
+    "artist": "Gebhard Fugel",
+    "year": "1921",
+    "location": "St. Antonius, Bad Saulgau",
     "license": "Public domain (pd)",
-    "source": "https://commons.wikimedia.org/wiki/File:Print,_Via_Crucis_-_Station_XIV,_The_Entombment,_ca._1749_(CH_18328471).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Saulgau_Antoniuskirche_Kreuzweg_Fugel_Station_14.jpg"
   },
   "viacrucis_04_2.jpg": {
     "title": "Christ Falls on the Way to Calvary (Lo Spasimo di Sicilia)",
@@ -791,14 +767,6 @@
     "license": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:Giusto_di_Gand,_La_comunione_degli_apostoli,_1474.jpg"
   },
-  "luminous_5_eucharist_opt5.jpg": {
-    "title": "The Last Supper",
-    "artist": "James Tissot",
-    "year": "between 1886 and 1894",
-    "location": "",
-    "license": "Public domain [PD-Art]",
-    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Last_Supper_(La_C%C3%A8ne_l%C3%A9gale)_-_James_Tissot.jpg"
-  },
   "sorrowful_1_agony_opt1.jpg": {
     "title": "Christ in Gethsemane",
     "artist": "Heinrich Hofmann",
@@ -1047,14 +1015,6 @@
     "license": "Public domain [PD-Art]",
     "source": "https://commons.wikimedia.org/wiki/File:Pietro_Perugino_cat48c.jpg"
   },
-  "glorious_2_ascension_opt3.jpg": {
-    "title": "The Ascension of Christ",
-    "artist": "Hans von Kulmbach",
-    "year": "1513",
-    "location": "Metropolitan Museum of Art",
-    "license": "CC0 [Cc-zero]",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Ascension_of_Christ_MET_DP280379.jpg"
-  },
   "glorious_2_ascension_opt4.jpg": {
     "title": "Ascension",
     "artist": "Jan Matejko",
@@ -1063,14 +1023,6 @@
     "license": "Public domain [PD-art-old-100-expired]",
     "source": "https://commons.wikimedia.org/wiki/File:Matejko_Ascension_of_Christ.jpg"
   },
-  "glorious_2_ascension_opt5.jpg": {
-    "title": "The Ascension",
-    "artist": "James Tissot",
-    "year": "between 1886 and 1894",
-    "location": "",
-    "license": "Public domain [PD-Art]",
-    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Ascension_-_James_Tissot.jpg"
-  },
   "glorious_3_pentecost_opt1.jpg": {
     "title": "Pentecost: the Holy Ghost descends upon Mary and the apostles",
     "artist": "Anthony van Dyck",
@@ -1078,14 +1030,6 @@
     "location": "",
     "license": "Public domain [PD-Art]",
     "source": "https://commons.wikimedia.org/wiki/File:Dyck,_Anthonis_van_-_Pouring_of_the_Holy_Ghost_-_Bildergalerie_Sanssouci.jpeg"
-  },
-  "glorious_3_pentecost_opt3.jpg": {
-    "title": "Pentecost",
-    "artist": "Jean Restout",
-    "year": "1732",
-    "location": "Musée du Louvre, Paris",
-    "license": "Public domain [PD-Art-100]",
-    "source": "https://commons.wikimedia.org/wiki/File:Restout_-_La_Pentec%C3%B4te_01.jpg"
   },
   "glorious_3_pentecost_opt4.jpg": {
     "title": "Pentecostés",
@@ -1150,5 +1094,29 @@
     "location": "Real Monasterio de Nuestra Señora de Guadalupe",
     "license": "Public domain [PD-Art]",
     "source": "https://commons.wikimedia.org/wiki/File:Coronacion_de_la_Virgen.jpg"
+  },
+  "luminous_3_kingdom_opt6.jpg": {
+    "title": "Christ Healing the Paralytic at the Pool of Bethesda",
+    "artist": "Bartolomé Esteban Murillo",
+    "year": "1667–1670",
+    "location": "National Gallery, London",
+    "license": "Public domain (pd)",
+    "source": "https://commons.wikimedia.org/wiki/File:Curacion_del_paralitico_Murillo_1670.jpg"
+  },
+  "glorious_2_ascension_opt6.jpg": {
+    "title": "The Ascension of the Lord",
+    "artist": "Francisco Bayeu",
+    "year": "c. 1760",
+    "location": "Museo del Prado, Madrid",
+    "license": "Public domain (pd)",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Ascensi%C3%B3n_del_Se%C3%B1or,_de_Francisco_Bayeu_(Museo_del_Prado).jpg"
+  },
+  "glorious_4_assumption_opt6.jpg": {
+    "title": "The Assumption of the Virgin",
+    "artist": "Juan Martín Cabezalero",
+    "year": "c. 1665",
+    "location": "Museo del Prado, Madrid",
+    "license": "Public domain (pd)",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Asunci%C3%B3n_de_la_Virgen_by_Juan_Mart%C3%ADn_Cabezalero.jpg"
   }
 }

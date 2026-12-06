@@ -1,0 +1,163 @@
+{
+  "id": "breve",
+  "title": "Bref chemin de croix",
+  "author": "Oraisons jaculatoires pour chaque station",
+  "order": 40,
+  "kind": "jaculatorias",
+  "stations": [
+    {
+      "number": 1,
+      "title": "Jésus est condamné à mort",
+      "image": "viacrucis_01.jpg",
+      "paragraphs": [
+        "Jésus, j’accepte les incompréhensions par amour pour toi.",
+        "Seigneur, garde-moi des jugements hâtifs.",
+        "Que je préfère ta volonté à l’approbation des autres.",
+        "Notre Mère, apprends-moi le silence qui aime."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Jésus est chargé de sa croix",
+      "image": "viacrucis_02.jpg",
+      "paragraphs": [
+        "Seigneur, aide-moi à embrasser ma croix d’aujourd’hui.",
+        "Jésus, que je ne me plaigne pas, mais que j’offre.",
+        "Donne-moi la constance dans les difficultés.",
+        "Que ma croix soit un chemin d’union avec toi."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Jésus tombe pour la première fois",
+      "image": "viacrucis_03.jpg",
+      "paragraphs": [
+        "Jésus, donne-moi l’humilité d’accepter ma faiblesse.",
+        "Seigneur, relève-moi quand je tombe.",
+        "Que je ne me décourage pas, mais que je recommence.",
+        "Notre Mère, tiens ma main dans la fatigue."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Jésus rencontre sa Mère",
+      "image": "viacrucis_04.jpg",
+      "paragraphs": [
+        "Marie, console-moi dans mes peines.",
+        "Jésus, que je te rencontre sur le visage de ceux qui souffrent.",
+        "Notre Mère, apprends-moi la fidélité dans la douleur.",
+        "Seigneur, que je sois une présence qui soulage."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Simon de Cyrène aide Jésus à porter sa croix",
+      "image": "viacrucis_05.jpg",
+      "paragraphs": [
+        "Jésus, rends-moi prompt à aider mon prochain.",
+        "Seigneur, que je serve avec joie et sans me plaindre.",
+        "Que je reconnaisse ta présence en celui qui est dans le besoin.",
+        "Notre Mère, élargis mon cœur à la charité."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Véronique essuie le visage de Jésus",
+      "image": "viacrucis_06.jpg",
+      "paragraphs": [
+        "Jésus, imprime ton visage dans mon âme.",
+        "Seigneur, donne-moi le courage d’être fidèle devant tous.",
+        "Que j’aie des gestes de pureté et de réconfort.",
+        "Notre Mère, garde mon regard tourné vers les choses d’en haut."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Jésus tombe pour la deuxième fois",
+      "image": "viacrucis_07.jpg",
+      "paragraphs": [
+        "Jésus, pardonne-moi de retomber dans les mêmes fautes.",
+        "Seigneur, donne-moi la force de persévérer.",
+        "Que je ne compte pas sur moi, mais sur ta grâce.",
+        "Notre Mère, aide-moi à me relever vite."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Jésus console les femmes de Jérusalem",
+      "image": "viacrucis_08.jpg",
+      "paragraphs": [
+        "Jésus, donne-moi un cœur sensible à la douleur des autres.",
+        "Seigneur, que je pleure sur mes péchés, non sur mes drames.",
+        "Que j’aie des paroles d’espérance.",
+        "Notre Mère, apprends-moi à consoler en vérité."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Jésus tombe pour la troisième fois",
+      "image": "viacrucis_09.jpg",
+      "paragraphs": [
+        "Jésus, par ta dernière chute, donne-moi la force jusqu’à la fin.",
+        "Seigneur, que je ne renonce jamais à la sainteté.",
+        "Que je m’abandonne à ta miséricorde.",
+        "Notre Mère, sois ma force à la dernière heure."
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Jésus est dépouillé de ses vêtements",
+      "image": "viacrucis_10.jpg",
+      "paragraphs": [
+        "Jésus, détache mon cœur des biens de la terre.",
+        "Seigneur, donne-moi la pureté et la simplicité.",
+        "Que je ne garde rien pour moi : tout pour toi.",
+        "Notre Mère, revêts-moi de la grâce de Dieu."
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Jésus est cloué sur la croix",
+      "image": "viacrucis_11.jpg",
+      "paragraphs": [
+        "Jésus, cloue mon cœur au tien sur la croix.",
+        "Seigneur, j’accepte les souffrances par amour pour toi.",
+        "Que je ne blesse pas les autres par mes paroles.",
+        "Notre Mère, apprends-moi le pardon total."
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Jésus meurt sur la croix",
+      "image": "viacrucis_12.jpg",
+      "paragraphs": [
+        "Jésus, je meurs au monde, je vis pour toi.",
+        "Seigneur, entre tes mains je remets mon esprit.",
+        "Tout est accompli : tu m’as aimé jusqu’au bout.",
+        "Notre Mère, place-moi près de ta douleur fidèle."
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Jésus est descendu de la croix",
+      "image": "viacrucis_13.jpg",
+      "paragraphs": [
+        "Marie, accueille-moi sur tes genoux de Mère.",
+        "Jésus, que je te reçoive avec amour dans l’Eucharistie.",
+        "Notre Mère, apprends-moi la piété sincère.",
+        "Seigneur, prépare mon cœur à être ton sépulcre."
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Jésus est mis au tombeau",
+      "image": "viacrucis_14.jpg",
+      "paragraphs": [
+        "Jésus, que j’attende la Résurrection avec espérance.",
+        "Seigneur, que ma vie intérieure soit ton repos.",
+        "Tire-moi du tombeau du péché et de la routine.",
+        "Notre Mère, garde ma foi dans le silence."
+      ]
+    }
+  ]
+}

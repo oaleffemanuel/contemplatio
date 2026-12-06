@@ -1,10 +1,9 @@
-import 'package:flutter/foundation.dart'
-    show defaultTargetPlatform, TargetPlatform;
 import 'package:flutter/material.dart';
 
 import 'package:url_launcher/url_launcher.dart';
 
 import '../app/theme.dart';
+import '../l10n/strings.dart';
 import '../widgets/readable_width.dart';
 import '../data/content_repository.dart';
 import '../data/models.dart';
@@ -12,7 +11,6 @@ import 'guide_screen.dart';
 import 'onboarding_screen.dart';
 import 'rosary_screen.dart' show RosaryScreen;
 import '../data/lumen_settings.dart';
-import '../widgets/lumen_button.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({
@@ -27,6 +25,7 @@ class SettingsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final settings = LumenScope.of(context);
+    final s = S.of(context);
     final bottom =
         MediaQuery.paddingOf(context).bottom + RosaryScreen.tabBarSpace;
     return SafeArea(
@@ -35,7 +34,7 @@ class SettingsScreen extends StatelessWidget {
         controller: scrollController,
         padding: EdgeInsets.fromLTRB(20, 18, 20, bottom + 16),
         children: [
-          Text('Ajustes', style: LumenType.title(34)),
+          Text(s.settings, style: LumenType.title(34)),
           const SizedBox(height: 24),
           _Group(
             children: [
@@ -44,13 +43,13 @@ class SettingsScreen extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text(
-                      'Tamanho do texto',
+                    Text(
+                      s.textSize,
                       style: TextStyle(fontWeight: FontWeight.w500),
                     ),
                     const SizedBox(height: 10),
                     Text(
-                      '“Senhor, ensina-nos a rezar.”',
+                      s.textSample,
                       style: LumenType.meditation(
                         settings.textScale * 0.85,
                         color: LumenColors.ivory,
@@ -76,8 +75,8 @@ class SettingsScreen extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text(
-                      'Tema',
+                    Text(
+                      s.theme,
                       style: TextStyle(fontWeight: FontWeight.w500),
                     ),
                     const SizedBox(height: 12),
@@ -91,18 +90,18 @@ class SettingsScreen extends StatelessWidget {
                           foregroundColor: LumenColors.ivory,
                           side: BorderSide(color: LumenColors.line),
                         ),
-                        segments: const [
+                        segments: [
                           ButtonSegment(
                             value: 'dark',
-                            label: _SegmentLabel('Escuro'),
+                            label: _SegmentLabel(s.themeDark),
                           ),
                           ButtonSegment(
                             value: 'light',
-                            label: _SegmentLabel('Claro'),
+                            label: _SegmentLabel(s.themeLight),
                           ),
                           ButtonSegment(
                             value: 'system',
-                            label: _SegmentLabel('Automático'),
+                            label: _SegmentLabel(s.themeAuto),
                           ),
                         ],
                         selected: {settings.themeMode},
@@ -118,8 +117,37 @@ class SettingsScreen extends StatelessWidget {
           _Group(
             children: [
               _Row(
+                icon: Icons.translate_rounded,
+                label: s.language,
+                value:
+                    settings.language == 'system'
+                        ? '${s.languageAuto} · ${s.languageName}'
+                        : s.languageName,
+                onTap: () => _pickLanguage(context),
+              ),
+            ],
+          ),
+          const SizedBox(height: 16),
+          _Group(
+            children: [
+              _Row(
+                icon: Icons.touch_app_outlined,
+                label: s.showTutorial,
+                onTap: () {
+                  // Shown again the next time each screen opens.
+                  settings
+                    ..setTutorialSeen('rosary', false)
+                    ..setTutorialSeen('via', false);
+                  RosaryScreen.open(
+                    context,
+                    repository,
+                    setId: mysterySetForWeekday(DateTime.now().weekday),
+                  );
+                },
+              ),
+              _Row(
                 icon: Icons.waving_hand_outlined,
-                label: 'Ver a introdução',
+                label: s.showIntro,
                 onTap:
                     () => _push(
                       context,
@@ -130,48 +158,68 @@ class SettingsScreen extends StatelessWidget {
               ),
               _Row(
                 icon: Icons.menu_book_outlined,
-                label: 'Contemplar os mistérios',
+                label: s.contemplateMysteries,
                 onTap: () => GuideScreen.open(context, repository),
               ),
               _Row(
                 icon: Icons.favorite_border_rounded,
-                label: 'Créditos e obras',
+                label: s.creditsAndWorks,
                 onTap:
                     () => _push(context, CreditsScreen(repository: repository)),
               ),
             ],
           ),
           const SizedBox(height: 16),
-          // Donations go through Pix on WhatsApp. App Store guideline 3.1.1 only
-          // allows tips via in-app purchase, so the appeal is Android-only; iOS
-          // keeps the plain contact row.
-          if (defaultTargetPlatform == TargetPlatform.android) ...[
-            const _SupportCard(),
-            const SizedBox(height: 16),
-          ],
+          // WhatsApp is only for reporting problems with the app.
           _Group(
             children: [
               _Row(
-                icon: Icons.chat_bubble_outline_rounded,
-                label: 'Falar no WhatsApp',
-                onTap:
-                    () => openWhatsApp(
-                      context,
-                      'Olá! Escrevo sobre o app Lumen.',
-                    ),
+                icon: Icons.bug_report_outlined,
+                label: s.talkOnWhatsApp,
+                onTap: () => openWhatsApp(context, s.whatsAppGreeting),
               ),
             ],
           ),
           const SizedBox(height: 28),
-          Center(
-            child: Text(
-              'Lumen · contemplar os mistérios de Cristo',
-              style: LumenType.caption,
-            ),
-          ),
+          Center(child: Text(s.footer, style: LumenType.caption)),
         ],
       ),
     );
+  }
+
+  static Future<void> _pickLanguage(BuildContext context) async {
+    final settings = LumenScope.of(context);
+    final s = S.of(context);
+    final chosen = await showModalBottomSheet<String>(
+      context: context,
+      backgroundColor: LumenColors.surface,
+      showDragHandle: true,
+      builder:
+          (context) => SafeArea(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                for (final (value, label) in [
+                  ('system', s.languageAuto),
+                  for (final l in S.all) (l.code, l.languageName),
+                ])
+                  ListTile(
+                    title: Text(label),
+                    trailing:
+                        settings.language == value
+                            ? Icon(
+                              Icons.check_rounded,
+                              color: LumenColors.accent,
+                            )
+                            : null,
+                    onTap: () => Navigator.of(context).pop(value),
+                  ),
+                const SizedBox(height: 8),
+              ],
+            ),
+          ),
+    );
+    if (chosen != null) settings.language = chosen;
   }
 
   static void _push(BuildContext context, Widget page) =>
@@ -183,6 +231,7 @@ const _whatsAppPhone = '5531975965032';
 
 Future<void> openWhatsApp(BuildContext context, String message) async {
   final messenger = ScaffoldMessenger.maybeOf(context);
+  final error = S.of(context).whatsAppError;
   final uri = Uri.parse(
     'https://wa.me/$_whatsAppPhone?text=${Uri.encodeComponent(message)}',
   );
@@ -191,49 +240,7 @@ Future<void> openWhatsApp(BuildContext context, String message) async {
     ok = await launchUrl(uri, mode: LaunchMode.externalApplication);
   } catch (_) {}
   if (!ok) {
-    messenger?.showSnackBar(
-      const SnackBar(content: Text('Não foi possível abrir o WhatsApp.')),
-    );
-  }
-}
-
-class _SupportCard extends StatelessWidget {
-  const _SupportCard();
-
-  @override
-  Widget build(BuildContext context) {
-    return Material(
-      color: LumenColors.surface,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text('APOIE O LUMEN', style: LumenType.section),
-            const SizedBox(height: 10),
-            Text(
-              'O Lumen é gratuito e sem anúncios. Manter o app publicado nas '
-              'lojas tem um custo todo ano. Se ele te ajuda a rezar, qualquer '
-              'valor ajuda.',
-              style: LumenType.body(1.0, color: LumenColors.ivory),
-            ),
-            const SizedBox(height: 16),
-            LumenButton(
-              label: 'Doar via Pix',
-              icon: Icons.favorite_rounded,
-              expand: true,
-              onPressed:
-                  () => openWhatsApp(
-                    context,
-                    'Olá! Quero ajudar a manter o Lumen publicado. '
-                    'Pode me mandar a chave Pix?',
-                  ),
-            ),
-          ],
-        ),
-      ),
-    );
+    messenger?.showSnackBar(SnackBar(content: Text(error)));
   }
 }
 
@@ -264,11 +271,19 @@ class _Group extends StatelessWidget {
 }
 
 class _Row extends StatelessWidget {
-  const _Row({required this.icon, required this.label, required this.onTap});
+  const _Row({
+    required this.icon,
+    required this.label,
+    required this.onTap,
+    this.value,
+  });
 
   final IconData icon;
   final String label;
   final VoidCallback onTap;
+
+  /// Current choice, shown in grey before the chevron.
+  final String? value;
 
   @override
   Widget build(BuildContext context) {
@@ -276,7 +291,14 @@ class _Row extends StatelessWidget {
       contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 4),
       leading: Icon(icon, color: LumenColors.accent, size: 22),
       title: Text(label, style: const TextStyle(fontWeight: FontWeight.w500)),
-      trailing: Icon(Icons.chevron_right_rounded, color: LumenColors.muted),
+      trailing: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (value != null)
+            Text(value!, style: LumenType.caption.copyWith(fontSize: 14)),
+          Icon(Icons.chevron_right_rounded, color: LumenColors.muted),
+        ],
+      ),
       onTap: onTap,
     );
   }
@@ -308,8 +330,9 @@ class CreditsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final s = S.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('Créditos')),
+      appBar: AppBar(title: Text(s.credits)),
       body: ReadableWidth(
         child: FutureBuilder(
           future: _load(),
@@ -321,13 +344,11 @@ class CreditsScreen extends StatelessWidget {
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 40),
               children: [
                 for (final a in anthologies) ...[
-                  Text('COLETÂNEA', style: LumenType.section),
+                  Text(s.anthology, style: LumenType.section),
                   const SizedBox(height: 6),
                   Text(a.title, style: LumenType.title(26)),
                   Text(
-                    'Organização do ${a.organizer}. As Vias Sacras de Santo '
-                    'Afonso, Newman, Madre Teresa, Ernestina de Champourcin e '
-                    'Frei Asinello vêm desta coletânea.',
+                    s.anthologyCredit(a.organizer),
                     style: LumenType.caption.copyWith(fontSize: 13.5),
                   ),
                   if (a.instagram != null)
@@ -344,12 +365,12 @@ class CreditsScreen extends StatelessWidget {
                               mode: LaunchMode.externalApplication,
                             ),
                         icon: const Icon(Icons.open_in_new_rounded, size: 16),
-                        label: const Text('@pe_albertoshintani no Instagram'),
+                        label: Text(s.onInstagram('@pe_albertoshintani')),
                       ),
                     ),
                   const Divider(height: 32),
                 ],
-                Text('TEXTOS', style: LumenType.section),
+                Text(s.texts, style: LumenType.section),
                 const SizedBox(height: 8),
                 for (final c in collections.where((c) => c.group == null))
                   Padding(
@@ -361,10 +382,10 @@ class CreditsScreen extends StatelessWidget {
                     ),
                   ),
                 const Divider(height: 32),
-                Text('PINTURAS', style: LumenType.section),
+                Text(s.paintings, style: LumenType.section),
                 const SizedBox(height: 8),
                 if (images.isEmpty)
-                  Text('Em breve.', style: LumenType.caption)
+                  Text(s.comingSoon, style: LumenType.caption)
                 else
                   for (final c in images)
                     Padding(
@@ -372,15 +393,15 @@ class CreditsScreen extends StatelessWidget {
                       child: Text(
                         '${c.artist} — ${c.title}'
                         '${c.year.isEmpty ? '' : ' (${c.year})'}\n'
-                        '${c.location.isEmpty ? '' : '${c.location} · '}${c.license}',
+                        '${c.location.isEmpty ? '' : '${c.location} · '}${s.licence(c.license)}',
                         style: LumenType.caption.copyWith(fontSize: 13),
                       ),
                     ),
                 const Divider(height: 32),
-                Text('TIPOGRAFIA', style: LumenType.section),
+                Text(s.typography, style: LumenType.section),
                 const SizedBox(height: 8),
                 Text(
-                  'EB Garamond e Inter — SIL Open Font License. Ícones: Fluent UI (MIT).',
+                  s.fontsLine,
                   style: LumenType.caption.copyWith(fontSize: 13.5),
                 ),
               ],

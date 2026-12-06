@@ -23,17 +23,72 @@ class PrayerText extends StatelessWidget {
 
   static const _symbolFallback = ['Apple Symbols', 'Noto Sans Symbols'];
 
+  static final _point = RegExp(r'^(\d+)\.\s+');
+
+  /// A numbered point of meditation ("1. Jesus ora no horto…").
+  static bool isPoint(String p) => _point.hasMatch(p.trim());
+
   @override
   Widget build(BuildContext context) {
     final body = LumenType.body(scale);
     final red = LumenColors.accentFor('sorrowful');
     final children = <Widget>[];
+    final gutter = 30 * scale;
+    // Inside a numbered point, the paragraphs that follow it belong to it
+    // and line up under its text.
+    var inPoint = false;
     for (final raw in paragraphs) {
       final p = raw.trim();
       if (p.isEmpty) continue;
+      if (p.startsWith('# ')) {
+        inPoint = false;
+        children.add(
+          Padding(
+            padding: EdgeInsets.only(
+              top: children.isEmpty ? 0 : 14,
+              bottom: 14,
+            ),
+            child: Row(
+              children: [
+                _block(p, body, red),
+                const SizedBox(width: 10),
+                Expanded(child: Divider(color: LumenColors.line, height: 1)),
+              ],
+            ),
+          ),
+        );
+        continue;
+      }
+      final point = jaculatorias ? null : _point.firstMatch(p);
+      if (point != null) {
+        inPoint = true;
+        children.add(
+          Padding(
+            padding: const EdgeInsets.only(top: 4, bottom: 16),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                SizedBox(
+                  width: gutter,
+                  child: Text(
+                    point.group(1)!,
+                    style: body.copyWith(
+                      fontFamily: LumenType.serif,
+                      color: LumenColors.gold,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ),
+                Expanded(child: _block(p.substring(point.end), body, red)),
+              ],
+            ),
+          ),
+        );
+        continue;
+      }
       children.add(
         Padding(
-          padding: const EdgeInsets.only(bottom: 16),
+          padding: EdgeInsets.only(left: inPoint ? gutter : 0, bottom: 16),
           child: _block(p, body, red),
         ),
       );

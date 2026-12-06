@@ -58,7 +58,9 @@ void main() {
     expect(settings.onboardingDone, isTrue);
   });
 
-  testWidgets('app opens on the home tab after the introduction', (tester) async {
+  testWidgets('app opens on the home tab after the introduction', (
+    tester,
+  ) async {
     SharedPreferences.setMockInitialValues({'onboardingDone': true});
     final settings = await LumenSettings.load();
     final repo = _diskRepository();
@@ -81,7 +83,9 @@ void main() {
     expect(find.text('MISTÉRIOS DE HOJE'), findsOneWidget);
   });
 
-  testWidgets('tapping the open tab scrolls it back to the top', (tester) async {
+  testWidgets('tapping the open tab scrolls it back to the top', (
+    tester,
+  ) async {
     SharedPreferences.setMockInitialValues({'onboardingDone': true});
     final settings = await LumenSettings.load();
     final repo = _diskRepository();

@@ -1,0 +1,163 @@
+{
+  "id": "breve",
+  "title": "Via Crucis breve",
+  "author": "Giaculatorie per ogni stazione",
+  "order": 40,
+  "kind": "jaculatorias",
+  "stations": [
+    {
+      "number": 1,
+      "title": "Gesù è condannato a morte",
+      "image": "viacrucis_01.jpg",
+      "paragraphs": [
+        "Gesù, accetto le incomprensioni per amore tuo.",
+        "Signore, liberami dal giudizio frettoloso.",
+        "Che io preferisca la tua volontà all’approvazione degli altri.",
+        "Madre nostra, insegnami il silenzio che ama."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Gesù è caricato della croce",
+      "image": "viacrucis_02.jpg",
+      "paragraphs": [
+        "Signore, aiutami ad abbracciare la mia croce di oggi.",
+        "Gesù, che io non mi lamenti, ma offra.",
+        "Dammi costanza nelle difficoltà.",
+        "Che la mia croce sia via di unione con te."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Gesù cade per la prima volta",
+      "image": "viacrucis_03.jpg",
+      "paragraphs": [
+        "Gesù, dammi l’umiltà di accettare la mia debolezza.",
+        "Signore, rialzami quando cado.",
+        "Che io non mi scoraggi, ma ricominci.",
+        "Madre nostra, tienimi per mano nella stanchezza."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Gesù incontra sua Madre",
+      "image": "viacrucis_04.jpg",
+      "paragraphs": [
+        "Maria, consolami nei miei dolori.",
+        "Gesù, che io ti incontri nel volto di chi soffre.",
+        "Madre nostra, insegnami la fedeltà nel dolore.",
+        "Signore, che io sia una presenza che dà sollievo."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Gesù è aiutato dal Cireneo",
+      "image": "viacrucis_05.jpg",
+      "paragraphs": [
+        "Gesù, rendimi pronto ad aiutare il prossimo.",
+        "Signore, che io serva con gioia e senza lamentarmi.",
+        "Che io riconosca la tua presenza in chi è nel bisogno.",
+        "Madre nostra, dilata il mio cuore alla carità."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "La Veronica asciuga il volto di Gesù",
+      "image": "viacrucis_06.jpg",
+      "paragraphs": [
+        "Gesù, imprimi il tuo volto nella mia anima.",
+        "Signore, dammi il coraggio di essere fedele davanti a tutti.",
+        "Che io abbia gesti di purezza e di consolazione.",
+        "Madre nostra, custodisci il mio sguardo per le cose del Cielo."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Gesù cade per la seconda volta",
+      "image": "viacrucis_07.jpg",
+      "paragraphs": [
+        "Gesù, perdona le mie ricadute negli stessi errori.",
+        "Signore, dammi la forza di perseverare.",
+        "Che io non confidi in me stesso, ma nella tua grazia.",
+        "Madre nostra, aiutami a rialzarmi subito."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Gesù incontra le donne di Gerusalemme",
+      "image": "viacrucis_08.jpg",
+      "paragraphs": [
+        "Gesù, dammi un cuore sensibile al dolore degli altri.",
+        "Signore, che io pianga i miei peccati, non i miei drammi.",
+        "Che io abbia parole di speranza.",
+        "Madre nostra, insegnami a consolare nella verità."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Gesù cade per la terza volta",
+      "image": "viacrucis_09.jpg",
+      "paragraphs": [
+        "Gesù, per la tua ultima caduta, dammi la fortezza finale.",
+        "Signore, che io non rinunci mai alla santità.",
+        "Che io mi abbandoni alla tua misericordia.",
+        "Madre nostra, sii la mia forza nell’ultima ora."
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Gesù è spogliato delle vesti",
+      "image": "viacrucis_10.jpg",
+      "paragraphs": [
+        "Gesù, distacca il mio cuore dai beni della terra.",
+        "Signore, dammi purezza e semplicità.",
+        "Che io non trattenga nulla per me: tutto per te.",
+        "Madre nostra, rivestimi della grazia di Dio."
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Gesù è inchiodato sulla croce",
+      "image": "viacrucis_11.jpg",
+      "paragraphs": [
+        "Gesù, inchioda il mio cuore al tuo sulla croce.",
+        "Signore, accetto i dolori per amore tuo.",
+        "Che io non ferisca gli altri con le mie parole.",
+        "Madre nostra, insegnami il perdono senza riserve."
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Gesù muore sulla croce",
+      "image": "viacrucis_12.jpg",
+      "paragraphs": [
+        "Gesù, muoio al mondo per vivere per te.",
+        "Signore, nelle tue mani affido il mio spirito.",
+        "Tutto è compiuto: mi hai amato sino alla fine.",
+        "Madre nostra, mettimi accanto al tuo dolore fedele."
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Gesù è deposto dalla croce",
+      "image": "viacrucis_13.jpg",
+      "paragraphs": [
+        "Maria, accoglimi nel tuo grembo di Madre.",
+        "Gesù, che io ti riceva con amore nell’Eucaristia.",
+        "Madre nostra, insegnami una pietà sincera.",
+        "Signore, prepara il mio cuore a essere il tuo sepolcro."
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Gesù è deposto nel sepolcro",
+      "image": "viacrucis_14.jpg",
+      "paragraphs": [
+        "Gesù, che io attenda con speranza la Risurrezione.",
+        "Signore, che la mia vita interiore sia il tuo riposo.",
+        "Liberami dal sepolcro del peccato e dell’abitudine.",
+        "Madre nostra, custodisci la mia fede nel silenzio."
+      ]
+    }
+  ]
+}

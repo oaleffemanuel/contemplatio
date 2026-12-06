@@ -1,0 +1,175 @@
+{
+  "id": "melodia-madre-teresa",
+  "title": "Via Crucis",
+  "author": "S. Teresia de Calcutta",
+  "order": 14,
+  "kind": "meditacao",
+  "group": "melodia-do-calvario",
+  "source": "  Hanc Viam Crucis Mater Teresia composuit occasione conclusionis Conventus Eucharistici Internationalis, Philadelphiae (in Civitatibus Foederatis Americae) anno 1976 celebrati. Iuvenibus destinata erat et inscribebatur: «Iter per Passionem Christi, heri et hodie». In ea sancta meditationes proponit de operibus caritatis in mundo hodierno.",
+  "intro": [
+    "Domine, adiuva nos ut discamus poenas et labores et cruciatus vitae cotidianae perferre; mors et ascensio tua nos erigat, ut ad maiorem et fecundiorem vitae abundantiam perveniamus.",
+    "Tu, qui patienter et humiliter profunditatem vitae humanae suscepisti, sicut et poenas et dolores crucis tuae, adiuva nos ut dolorem et difficultates quas unusquisque novus dies nobis affert accipiamus, et ut crescamus ut personae tibique similiores efficiamur.",
+    "Fac nos patientia et animo perseverare posse, et confirma fiduciam nostram in auxilio tuo. Da nobis intellegere nos plenam vitam assequi non posse, nisi paulatim nobis ipsis et cupiditatibus nostris propriis moriamur. Nam solum si tecum morimur, tecum resurgere possumus. Amen."
+  ],
+  "stations": [
+    {
+      "number": 1,
+      "title": "Iesus morte damnatur",
+      "image": "viacrucis_01.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Mane autem facto, consilium inierunt omnes principes sacerdotum et seniores populi adversus Iesum, ut eum morti traderent. Et vinctum adduxerunt eum et tradiderunt Pilato praesidi» (Mt 27, 1-2).",
+        "Parvulus esuriens, qui panem suum frustulatim comedit, quia timet ne nimis cito finiatur et iterum esuriat. Haec est prima statio Calvariae.",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Iesus crucem suscipit",
+      "image": "viacrucis_02.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Tunc ergo tradidit eis illum ut crucifigeretur. Susceperunt autem Iesum; et baiulans sibi crucem exivit in eum, qui dicitur Calvariae, locum, quod Hebraice dicitur Golgotha» (Io 19, 16-17).",
+        "Nonne recte dico? Saepe aspicimus sed nihil videmus! Omnes nos crucem portare debemus et Christum ad Calvariam sequi, si eum iterum invenire volumus. Credo Iesum Christum, ante mortem suam, nobis Corpus et Sanguinem suum dedisse, ut vivere possemus et satis animi haberemus ad crucem portandam eumque sequendum, gradatim.",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Iesus primum sub cruce cadit",
+      "image": "viacrucis_03.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Dixit Iesus: Si quis vult post me venire, abneget semetipsum et tollat crucem suam et sequatur me. Qui enim voluerit animam suam salvam facere, perdet eam; qui autem perdiderit animam suam, hic salvam faciet eam» (Mt 16, 24).",
+        "In stationibus nostrae Viae Crucis videmus pauperes et esurientes cadere, sicut Christus cecidit. Adsumusne ut eum adiuvemus?",
+        "Adsumusne cum sacrificio nostro, vero pane nostro? Sunt milia et milia hominum qui pro exiguo amore, pro parva aestimatione morerentur. Haec est statio Viae Crucis in qua Iesus fame cadit.",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Iesus Matri suae occurrit",
+      "image": "viacrucis_04.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Magnificat anima mea Dominum, et exsultavit spiritus meus in Deo salvatore meo, quia respexit humilitatem ancillae suae. Ecce enim ex hoc beatam me dicent omnes generationes, quia fecit mihi magna, qui potens est» (Lc 1, 45-49).",
+        "Novimus quartam Viae Crucis stationem, in qua Iesus Matri suae occurrit. Sumusne nos qui poenas matris patimur? Matris amoris et intellegentiae plenae? Adsumusne ut iuventutem nostram intellegamus, si cadit? Si sola est? Si se amari non sentit? Adsumusne tunc?",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Simon Cyrenaeus Iesum adiuvat crucem portare",
+      "image": "viacrucis_05.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Et cum ducerent eum, apprehenderunt Simonem quendam Cyrenensem venientem de villa, et imposuerunt illi crucem portare post Iesum» (Lc 23, 26).",
+        "Simon Cyrenaeus crucem tollebat et Iesum sequebatur, eum adiuvabat crucem suam portare. Iis quae per annum dedistis in signum amoris erga iuventutem, milibus et milionibus rerum quas Christo in pauperibus fecistis, Simon Cyrenaeus fuistis in singulis actibus vestris.",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Veronica faciem Iesu abstergit",
+      "image": "viacrucis_06.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Esurivi enim, et dedistis mihi manducare; sitivi, et dedistis mihi bibere» (Mt, 25, 35).",
+        "Erga pauperes, derelictos, non desideratos, sumusne sicut Veronica? Adsumusne ut eorum sollicitudines auferamus et poenas eorum participemus? An ex superbis sumus qui praetereunt et videre non possunt?",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Iesus iterum cadit",
+      "image": "viacrucis_07.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Quae est mater mea, et qui sunt fratres mei? Et extendens manum in discipulos suos dixit Iesus: Ecce mater mea et fratres mei; quicumque enim fecerit voluntatem Patris mei, ipse meus frater et soror et mater est» (Mt 12, 48-50).",
+        "Iesus iterum cadit. Colligimusne e via homines qui ut animalia vixerunt et ut angeli mortui sunt? Adsumus ut eos erigamus.",
+        "Etiam in patria vestra videre potestis homines in hortis publicis, solos, non desideratos, sine cura, sedentes, miseros. Eos verbo «ebriosos» reicimus. Nihil nostra interest. Sed Iesus est qui manibus nostris eget ad eorum vultus abstergendos. Potestisne id facere? An praeteribitis non aspicientes?",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Mulieres Ierusalem Dominum nostrum flent",
+      "image": "viacrucis_08.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Sequebatur autem illum multa turba populi et mulierum, quae plangebant et lamentabantur eum. Conversus autem ad illas Iesus dixit: Filiae Ierusalem, nolite flere super me, sed super vos ipsas flete et super filios vestros» (Lc 23, 27-28).",
+        "Pater sancte, oro pro eis ut nomini tuo sancto consecrentur, a te sanctificatae; ut se servitio tuo dedant, se tibi in sacrificium tradant. Propterea et ego me consecro et me in sacrificium cum Christo trado.",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Iesus tertio cadit",
+      "image": "viacrucis_09.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Haec locutus sum vobis, ut in me pacem habeatis. In mundo pressuram habebitis, sed confidite: ego vici mundum» (Io 16, 33).",
+        "Iesus iterum cadit pro te et pro me. Vestes ei detrahunt; hodie parvulis amor ante nativitatem eripitur. Mori debent, quia nos hos infantes non desideramus.",
+        "Hi infantes nudi manere debent, quia eos non desideramus, et Iesus hunc gravem dolorem suscipit. Nondum natus hunc dolorem suscipit, quia nihil aliud ei restat nisi eum desiderare, eum amare, cum fratre meo, cum sorore mea manere.",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Iesus vestibus spoliatur",
+      "image": "viacrucis_10.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Milites ergo cum crucifixissent eum, acceperunt vestimenta eius et fecerunt quattuor partes, unicuique militi partem, et tunicam» (Io 19, 23).",
+        "Domine, adiuva nos ut discamus poenas, labores et cruciatus vitae cotidianae perferre, ut semper ad maiorem et fecundiorem vitae abundantiam perveniamus!",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Iesus cruci affigitur",
+      "image": "viacrucis_11.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Et postquam venerunt in locum, qui vocatur Calvariae, ibi crucifixerunt eum et latrones. Iesus autem dicebat: Pater, dimitte illis, non enim sciunt quid faciunt» (Lc 23, 33).",
+        "Iesus crucifigitur. Quot mente debiles et infirmi valetudinaria implent! Quot sunt in ipsa patria nostra. Visitamusne eos? Participamusne cum eis hanc Calvariam? Scimusne aliquid de eis?",
+        "Iesus nobis dixit: Si vultis discipuli mei esse, tollite crucem et sequimini me; et censet nos crucem tollere debere et ei in esurientibus cibum dare, nudos visitare eosque propter ipsum in domum nostram recipere et eam eorum habitaculum facere.",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Iesus in cruce moritur",
+      "image": "viacrucis_12.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Cum ergo accepisset Iesus acetum, dixit: Consummatum est. Et inclinato capite tradidit spiritum» (Io 19, 30).",
+        "Incipiamus stationes nostrae propriae Viae Crucis cum animo et magno gaudio, quia Iesum habemus in sacra Communione, qui est Panis vitae, qui nobis vitam et robur dat! Passio eius est vigor noster, gaudium nostrum, puritas nostra. Sine eo nihil facere possumus.",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Iesus in ulnis sanctissimae Matris suae deponitur",
+      "image": "viacrucis_13.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Cum autem sero factum esset, venit quidam homo dives ab Arimathaea, nomine Ioseph, qui et ipse discipulus erat Iesu; accepit corpus et involvit illud in sindone munda» (Mt 27, 57-59).",
+        "Vos iuvenes, amoris et vigoris pleni, nolite vires vestras in rebus inanibus consumere!",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum."
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Iesus in sepulcro ponitur",
+      "image": "viacrucis_14.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "«Erat autem in loco, ubi crucifixus est, hortus, et in horto monumentum novum, in quo nondum quisquam positus erat; ibi posuerunt Iesum» (Io 19, 41-42).",
+        "Circumspicite et videte, aspicite fratres et sorores vestras, non solum in patria vestra, sed ubique sunt homines esurientes qui vos exspectant.",
+        "Nudi, qui patriam non habent. Omnes vos aspiciunt! Nolite eis terga vertere, quia ipsi sunt ipse Christus!",
+        "℣ Domine, peccavi.\n℟ Miserere mei et misericordiam fac mecum.◼️"
+      ]
+    }
+  ]
+}

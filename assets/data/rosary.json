@@ -3,6 +3,7 @@
     {
       "id": "joyful",
       "title": "Mistérios Gozosos",
+      "short_title": "Gozosos",
       "mysteries": [
         {
           "number": 1,
@@ -13,7 +14,10 @@
             "Maria, faze meu coração disponível à vontade de Deus, sem condições.",
             "Senhor, que eu trabalhe bem e em paz, porque contigo tudo tem sentido.",
             "Nossa Mãe, ensina-me a começar e recomeçar: hoje, agora.",
-            "Jesus, cresce em mim: menos eu, mais Tu."
+            "Jesus, cresce em mim: menos eu, mais Tu.",
+            "Maria, cheia de graça, ensina-me a escutar.",
+            "Senhor, eis-me aqui: faça-se em mim a tua vontade.",
+            "Jesus, que eu guarde tua Palavra no coração."
           ],
           "images": [
             "joyful_1_annunciation_1.jpg",
@@ -33,7 +37,10 @@
             "Jesus, que eu leve tua presença aos outros com simplicidade.",
             "Senhor, tira-me do centro: faz de mim instrumento.",
             "Nossa Mãe, que eu tenha um coração grande e prático.",
-            "Jesus, que eu santifique o cotidiano com caridade concreta."
+            "Jesus, que eu santifique o cotidiano com caridade concreta.",
+            "Maria, que minha alma também engrandeça o Senhor.",
+            "Jesus, que eu reconheça tua presença nos outros.",
+            "Nossa Mãe, dá-me alegria para levar Jesus a quem precisa."
           ],
           "images": [
             "joyful_2_visitation_2.jpg",
@@ -54,7 +61,10 @@
             "Senhor, que eu te encontre no silêncio, sem barulho por dentro.",
             "Maria, ajuda-me a amar a pobreza do coração: desapego e alegria.",
             "Jesus, que minha casa seja lugar de paz e presença de Deus.",
-            "Meu Deus, que eu não me acostume com o milagre do teu amor."
+            "Meu Deus, que eu não me acostume com o milagre do teu amor.",
+            "Menino Jesus, vem nascer no meu coração.",
+            "José, ensina-me a cuidar de Jesus e de Maria.",
+            "Glória a Deus nas alturas e paz na minha casa."
           ],
           "images": [
             "joyful_3_nativity_1.jpg",
@@ -74,7 +84,10 @@
             "Maria, ensina-me a obedecer com paz, mesmo sem entender tudo.",
             "Jesus, que eu cumpra meu dever de cada dia com amor.",
             "Nossa Mãe, faze-me fiel: firme nas pequenas coisas.",
-            "Senhor, dá-me pureza de intenção: só por ti, só contigo."
+            "Senhor, dá-me pureza de intenção: só por ti, só contigo.",
+            "Jesus, luz das nações, ilumina meus passos.",
+            "Maria, que eu una minhas dores às tuas.",
+            "Senhor, que eu espere em ti como Simeão e Ana."
           ],
           "images": [
             "joyful_4_presentation_1.jpg",
@@ -95,7 +108,10 @@
             "Senhor, quando eu me distrair, traz-me de volta com ternura.",
             "Maria, guia minha vida interior: oração simples e constante.",
             "Jesus, que eu ame as coisas do Pai com alegria e ordem.",
-            "Senhor, que eu saiba “perder” tempo contigo: é o melhor investimento."
+            "Senhor, que eu saiba “perder” tempo contigo: é o melhor investimento.",
+            "Jesus, que eu nunca te perca pelo pecado.",
+            "Maria, quando eu te procurar, mostra-me teu Filho.",
+            "Senhor, que eu cresça em sabedoria e em graça."
           ],
           "images": [
             "joyful_5_finding_2.jpg",
@@ -111,6 +127,7 @@
     {
       "id": "luminous",
       "title": "Mistérios Luminosos",
+      "short_title": "Luminosos",
       "mysteries": [
         {
           "number": 1,
@@ -121,7 +138,10 @@
             "Jesus, purifica minhas intenções e meu olhar.",
             "Espírito Santo, guia minhas decisões: com luz e coragem.",
             "Senhor, que eu viva com dignidade cristã no meu trabalho.",
-            "Nossa Mãe, leva-me a Jesus: sempre."
+            "Nossa Mãe, leva-me a Jesus: sempre.",
+            "Jesus, que eu viva a graça do meu batismo.",
+            "Espírito Santo, desce sobre mim como desceste sobre Jesus.",
+            "Senhor, lava-me de novo: quero ser todo teu."
           ],
           "images": [
             "luminous_1_baptism_opt1.jpg",
@@ -141,7 +161,10 @@
             "Senhor, transforma minha água em vinho: rotina em amor.",
             "Jesus, eu confio: “fazei tudo o que Ele vos disser”.",
             "Nossa Mãe, ensina-me a obedecer com alegria.",
-            "Senhor, que eu não reclame: que eu recomece."
+            "Senhor, que eu não reclame: que eu recomece.",
+            "Jesus, abençoa as famílias e os que se amam.",
+            "Maria, repara no que falta à minha casa.",
+            "Senhor, guarda o melhor vinho para o fim."
           ],
           "images": [
             "luminous_2_cana_1.jpg",
@@ -162,9 +185,13 @@
             "Senhor, faze-me simples: fé sem complicação.",
             "Que eu leve teu Reino com alegria no ordinário.",
             "Jesus, dá-me fome de santidade: de verdade.",
-            "Nossa Mãe, ajuda-me a ser luz no meu ambiente."
+            "Nossa Mãe, ajuda-me a ser luz no meu ambiente.",
+            "Jesus, que eu busque primeiro o teu Reino.",
+            "Senhor, dá-me um coração de pobre e de criança.",
+            "Jesus, perdoa-me: eu creio na tua misericórdia."
           ],
           "images": [
+            "luminous_3_kingdom_opt6.jpg",
             "luminous_3_kingdom_1.jpg",
             "luminous_3_kingdom_opt1.jpg",
             "luminous_3_kingdom_opt2.jpg",
@@ -182,7 +209,10 @@
             "Senhor, fortalece minha fé quando vier a cruz.",
             "Que eu escute tua voz e obedeça, com paz.",
             "Cristo, transfigura meu trabalho: que seja oração.",
-            "Maria, sustenta minha fidelidade: hoje e sempre."
+            "Maria, sustenta minha fidelidade: hoje e sempre.",
+            "Senhor, como é bom estarmos aqui contigo.",
+            "Jesus, mostra-me teu rosto.",
+            "Pai, que eu escute o teu Filho amado."
           ],
           "images": [
             "luminous_4_transfiguration_opt3.jpg",
@@ -202,12 +232,14 @@
             "Senhor, aumenta minha fome por ti.",
             "Que eu te receba com alma limpa e coração ardente.",
             "Jesus, ensina-me a amar como tu amas: até o fim.",
-            "Nossa Mãe, leva-me à Missa: com desejo e gratidão."
+            "Nossa Mãe, leva-me à Missa: com desejo e gratidão.",
+            "Jesus, eu creio que estás aqui.",
+            "Senhor, eu não sou digno: mas dize uma palavra.",
+            "Jesus, faze de mim um sacrário vivo."
           ],
           "images": [
             "luminous_5_eucharist_1.jpg",
             "luminous_5_eucharist_opt1.jpg",
-            "luminous_5_eucharist_opt5.jpg",
             "luminous_5_eucharist_opt4.jpg",
             "luminous_5_eucharist_2.jpg"
           ]
@@ -217,6 +249,7 @@
     {
       "id": "sorrowful",
       "title": "Mistérios Dolorosos",
+      "short_title": "Dolorosos",
       "mysteries": [
         {
           "number": 1,
@@ -227,7 +260,10 @@
             "Senhor, nas minhas angústias, faze-me firme.",
             "Que eu vigie e reze, sem fugir.",
             "Jesus, dá-me fortaleza para dizer “faça-se”.",
-            "Nossa Mãe, segura minha mão quando eu tremer."
+            "Nossa Mãe, segura minha mão quando eu tremer.",
+            "Pai, não se faça a minha vontade, mas a tua.",
+            "Jesus, que eu não te deixe sozinho.",
+            "Senhor, dá-me força quando a oração custar."
           ],
           "images": [
             "sorrowful_1_agony_2.jpg",
@@ -248,7 +284,10 @@
             "Jesus, dá-me domínio: coração limpo e forte.",
             "Que eu seja penitente alegre: sem drama.",
             "Senhor, que eu vença a preguiça com amor.",
-            "Nossa Mãe, ajuda-me a recomeçar com humildade."
+            "Nossa Mãe, ajuda-me a recomeçar com humildade.",
+            "Jesus, por tuas chagas, cura as minhas.",
+            "Senhor, que eu ofereça o cansaço do corpo.",
+            "Jesus, dá-me pureza: corpo e alma para ti."
           ],
           "images": [
             "sorrowful_2_scourging_opt2.jpg",
@@ -269,7 +308,10 @@
             "Senhor, ensina-me a calar e a amar.",
             "Que eu não busque aplauso: só fidelidade.",
             "Jesus, dá-me humildade e alegria.",
-            "Nossa Mãe, livra-me da vaidade que me rouba a paz."
+            "Nossa Mãe, livra-me da vaidade que me rouba a paz.",
+            "Jesus, que eu aceite ser esquecido por amor.",
+            "Senhor, guarda-me da crítica e da ironia.",
+            "Jesus, Rei de espinhos, eu te escolho."
           ],
           "images": [
             "sorrowful_3_thorns_opt3.jpg",
@@ -284,18 +326,19 @@
         {
           "number": 4,
           "name": "Jesus carrega a Cruz",
-          "image": "sorrowful_4_cross_1.jpg",
+          "image": "sorrowful_4_cross_opt1.jpg",
           "meditations": [
             "Senhor, ajuda-me a carregar minha cruz com amor.",
             "Jesus, que eu não reclame: que eu ofereça.",
             "Que eu seja constante: mesmo cansado.",
             "Jesus, dá-me paciência com os outros e comigo.",
-            "Nossa Mãe, ensina-me a amar o caminho da cruz."
+            "Nossa Mãe, ensina-me a amar o caminho da cruz.",
+            "Jesus, que eu seja teu Cirineu.",
+            "Senhor, quando eu cair, ajuda-me a levantar.",
+            "Maria, encontra-me no caminho."
           ],
           "images": [
-            "sorrowful_4_cross_1.jpg",
             "sorrowful_4_cross_opt5.jpg",
-            "sorrowful_4_cross_2.jpg",
             "sorrowful_4_cross_opt3.jpg",
             "sorrowful_4_cross_opt1.jpg",
             "sorrowful_4_cross_opt2.jpg",
@@ -311,7 +354,10 @@
             "Senhor, perdoa-me: e ensina-me a perdoar.",
             "Jesus, que eu te ame até o fim.",
             "Que eu viva com gratidão: tu morreste por mim.",
-            "Nossa Mãe, coloca-me junto da Cruz, fiel e em paz."
+            "Nossa Mãe, coloca-me junto da Cruz, fiel e em paz.",
+            "Pai, em tuas mãos entrego o meu espírito.",
+            "Jesus, lembra-te de mim no teu Reino.",
+            "Maria, eis o teu filho: recebe-me."
           ],
           "images": [
             "sorrowful_5_crucifixion_1.jpg",
@@ -326,6 +372,7 @@
     {
       "id": "glorious",
       "title": "Mistérios Gloriosos",
+      "short_title": "Gloriosos",
       "mysteries": [
         {
           "number": 1,
@@ -336,7 +383,10 @@
             "Senhor, dá-me alegria verdadeira: a tua.",
             "Jesus, faz-me recomeçar com coragem.",
             "Que eu viva como ressuscitado: sem medo.",
-            "Nossa Mãe, ensina-me a sorrir por dentro: Deus venceu."
+            "Nossa Mãe, ensina-me a sorrir por dentro: Deus venceu.",
+            "Jesus vivo, caminha comigo como em Emaús.",
+            "Senhor, que eu não procure entre os mortos quem vive.",
+            "Aleluia: Cristo venceu a morte e o pecado."
           ],
           "images": [
             "glorious_1_resurrection_1.jpg",
@@ -357,16 +407,18 @@
             "Jesus, aumenta minha fé nas coisas invisíveis.",
             "Que eu trabalhe bem aqui, pensando no alto.",
             "Senhor, dá-me audácia para anunciar-te com a vida.",
-            "Nossa Mãe, guarda meu coração: firme, alegre, fiel."
+            "Nossa Mãe, guarda meu coração: firme, alegre, fiel.",
+            "Jesus, tu estás comigo todos os dias.",
+            "Senhor, que eu não fique parado olhando para o céu.",
+            "Jesus, prepara-me um lugar junto de ti."
           ],
           "images": [
+            "glorious_2_ascension_opt6.jpg",
             "glorious_2_ascension_2.jpg",
             "glorious_2_ascension_opt1.jpg",
             "glorious_2_ascension_opt4.jpg",
-            "glorious_2_ascension_opt5.jpg",
             "glorious_2_ascension_1.jpg",
-            "glorious_2_ascension_opt2.jpg",
-            "glorious_2_ascension_opt3.jpg"
+            "glorious_2_ascension_opt2.jpg"
           ]
         },
         {
@@ -378,15 +430,17 @@
             "Senhor, dá-me coragem para ser testemunha.",
             "Que eu fale de ti com naturalidade e alegria.",
             "Espírito Santo, ordena minha mente e meu coração.",
-            "Nossa Mãe, faz de mim instrumento dócil de Deus."
+            "Nossa Mãe, faz de mim instrumento dócil de Deus.",
+            "Vem, Espírito Santo, enche o meu coração.",
+            "Espírito Santo, dá-me teus dons: sabedoria e fortaleza.",
+            "Maria, Esposa do Espírito Santo, reza por mim."
           ],
           "images": [
             "glorious_3_pentecost_1.jpg",
             "glorious_3_pentecost_opt4.jpg",
             "glorious_3_pentecost_opt5.jpg",
             "glorious_3_pentecost_2.jpg",
-            "glorious_3_pentecost_opt1.jpg",
-            "glorious_3_pentecost_opt3.jpg"
+            "glorious_3_pentecost_opt1.jpg"
           ]
         },
         {
@@ -398,10 +452,13 @@
             "Nossa Mãe, guarda meu coração puro e alegre.",
             "Que eu viva com dignidade de filho de Deus.",
             "Maria, ensina-me a fidelidade silenciosa.",
-            "Senhor, dá-me amor a ti: sem medidas."
+            "Senhor, dá-me amor a ti: sem medidas.",
+            "Maria, elevada ao Céu, puxa-me para o alto.",
+            "Nossa Mãe, espera por mim lá no Céu.",
+            "Maria, que eu cuide do meu corpo: é templo de Deus."
           ],
           "images": [
-            "glorious_4_assumption_2.jpg",
+            "glorious_4_assumption_opt6.jpg",
             "glorious_4_assumption_1.jpg",
             "glorious_4_assumption_opt1.jpg",
             "glorious_4_assumption_opt4.jpg",
@@ -417,14 +474,17 @@
             "Nossa Mãe, governa meu coração: para Jesus.",
             "Que eu seja fiel nas pequenas coisas, com amor.",
             "Maria, dá-me pureza de intenção e alegria.",
-            "Senhor, leva-me ao Céu: pela mão de Maria."
+            "Senhor, leva-me ao Céu: pela mão de Maria.",
+            "Salve, Rainha, Mãe de misericórdia.",
+            "Maria, Rainha da paz, reina na minha família.",
+            "Nossa Mãe, que eu te ame como Jesus te ama."
           ],
           "images": [
             "glorious_5_coronation_1.jpg",
             "glorious_5_coronation_opt3.jpg",
-            "glorious_5_coronation_opt1.jpg",
             "glorious_5_coronation_opt2.jpg",
-            "glorious_5_coronation_2.jpg"
+            "glorious_5_coronation_2.jpg",
+            "glorious_5_coronation_opt1.jpg"
           ]
         }
       ]

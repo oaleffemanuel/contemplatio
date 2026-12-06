@@ -4,6 +4,7 @@ import '../widgets/readable_width.dart';
 import 'package:fluentui_system_icons/fluentui_system_icons.dart';
 
 import '../data/content_repository.dart';
+import '../l10n/strings.dart';
 import '../widgets/liquid_tab_bar.dart';
 import '../widgets/lumen_icons.dart';
 import 'home_screen.dart';
@@ -13,16 +14,32 @@ import 'via_sacra_screen.dart';
 
 /// Início · Rosário · Via Sacra · Ajustes under a liquid-glass tab bar.
 class HomeShell extends StatefulWidget {
-  const HomeShell({super.key, required this.repository});
+  const HomeShell({
+    super.key,
+    required this.repository,
+    this.initialTab = 0,
+    this.onTab,
+  });
 
   final ContentRepository repository;
+
+  /// Tab to open on; the app passes the last one so a theme or language
+  /// change keeps the person where they were.
+  final int initialTab;
+  final ValueChanged<int>? onTab;
 
   @override
   State<HomeShell> createState() => _HomeShellState();
 }
 
 class _HomeShellState extends State<HomeShell> {
-  int _tab = 0;
+  late int _tab = widget.initialTab;
+
+  void _go(int tab) {
+    setState(() => _tab = tab);
+    widget.onTab?.call(tab);
+  }
+
   final _scrolls = List.generate(4, (_) => ScrollController());
 
   @override
@@ -50,62 +67,72 @@ class _HomeShellState extends State<HomeShell> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      extendBody: true,
-      body: IndexedStack(
-        index: _tab,
-        children: [
-          for (final page in <Widget>[
-            HomeScreen(
-              repository: widget.repository,
-              scrollController: _scrolls[0],
-              onOpenTab: (i) => setState(() => _tab = i),
-            ),
-            RosarySetsScreen(
-              repository: widget.repository,
-              scrollController: _scrolls[1],
-            ),
-            ViaSacraScreen(
-              repository: widget.repository,
-              scrollController: _scrolls[2],
-            ),
-            SettingsScreen(
-              repository: widget.repository,
-              scrollController: _scrolls[3],
-            ),
-          ])
-            ReadableWidth(child: page),
-        ],
-      ),
-      bottomNavigationBar: ReadableWidth(
-        maxWidth: 560,
-        shrinkHeight: true,
-        child: LiquidTabBar(
+    final s = S.of(context);
+    // Android back on another tab goes to Início first, not out of the app.
+    return PopScope(
+      canPop: _tab == 0,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _go(0);
+      },
+      child: Scaffold(
+        extendBody: true,
+        body: IndexedStack(
           index: _tab,
-          onChanged: (i) => setState(() => _tab = i),
-          onReselect: _scrollToTop,
-          tabs: [
-            LiquidTab(
-              label: 'Início',
-              icon: _fi(FluentIcons.home_24_regular),
-              selectedIcon: _fi(FluentIcons.home_24_filled),
-            ),
-            LiquidTab(
-              label: 'Mistérios',
-              icon: (c) => RosaryIcon(color: c, size: 26),
-              selectedIcon: (c) => RosaryIcon(color: c, size: 26, filled: true),
-            ),
-            LiquidTab(
-              label: 'Via Sacra',
-              icon: (c) => CrossIcon(color: c, size: 26),
-              selectedIcon: (c) => CrossIcon(color: c, size: 26, filled: true),
-            ),
-            LiquidTab(
-              label: 'Ajustes',
-              icon: _fi(FluentIcons.settings_24_regular),
-              selectedIcon: _fi(FluentIcons.settings_24_filled),
-            ),
+          children: [
+            for (final page in <Widget>[
+              HomeScreen(
+                repository: widget.repository,
+                scrollController: _scrolls[0],
+                onOpenTab: _go,
+              ),
+              RosarySetsScreen(
+                repository: widget.repository,
+                scrollController: _scrolls[1],
+              ),
+              ViaSacraScreen(
+                repository: widget.repository,
+                scrollController: _scrolls[2],
+              ),
+              SettingsScreen(
+                repository: widget.repository,
+                scrollController: _scrolls[3],
+              ),
+            ])
+              ReadableWidth(child: page),
           ],
+        ),
+        bottomNavigationBar: ReadableWidth(
+          maxWidth: 560,
+          shrinkHeight: true,
+          child: LiquidTabBar(
+            index: _tab,
+            onChanged: _go,
+            onReselect: _scrollToTop,
+            tabs: [
+              LiquidTab(
+                label: s.tabHome,
+                icon: _fi(FluentIcons.home_24_regular),
+                selectedIcon: _fi(FluentIcons.home_24_filled),
+              ),
+              LiquidTab(
+                label: s.tabMysteries,
+                icon: (c) => RosaryIcon(color: c, size: 26),
+                selectedIcon:
+                    (c) => RosaryIcon(color: c, size: 26, filled: true),
+              ),
+              LiquidTab(
+                label: s.tabViaSacra,
+                icon: (c) => CrossIcon(color: c, size: 26),
+                selectedIcon:
+                    (c) => CrossIcon(color: c, size: 26, filled: true),
+              ),
+              LiquidTab(
+                label: s.tabSettings,
+                icon: _fi(FluentIcons.settings_24_regular),
+                selectedIcon: _fi(FluentIcons.settings_24_filled),
+              ),
+            ],
+          ),
         ),
       ),
     );

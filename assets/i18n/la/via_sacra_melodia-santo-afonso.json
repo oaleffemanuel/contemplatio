@@ -1,0 +1,185 @@
+{
+  "id": "melodia-santo-afonso",
+  "title": "Via Crucis",
+  "author": "S. Alfonsus Maria de Ligorio",
+  "order": 12,
+  "kind": "meditacao",
+  "group": "melodia-do-calvario",
+  "source": "",
+  "intro": [
+    "Domine Iesu Christe, tu tam amanter hanc viam ingressus es, ut mortem pro me obires; ego vero multoties eo deveni, ut te contemnerem.",
+    "Nunc autem ex tota anima mea amo te, et quia te amo, paenitet me ex intimo corde quod tibi displicui. Ignosce mihi, et patere ut in hac via me tibi comitem adiungam.",
+    "Tu, amore mei ductus, pergis ad locum ubi pro me moriturus es, et ego vicissim, tui amore ductus, desidero te comitari, ut una tecum, amantissime Redemptor, moriar.",
+    "O mi Iesu, volo coniunctim tecum et vivere et mori."
+  ],
+  "stations": [
+    {
+      "number": 1,
+      "title": "Iesus morte damnatur",
+      "image": "viacrucis_01.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus quomodo Iesus Christus, iam flagellatus et spinis coronatus, tandem iniuste a Pilato morte damnatus est.",
+        "Oratio. — O Iesu adorande, non Pilatus, sed vita mea iniqua te morti addixit. Per meritum huius tam acerbi itineris, quod ad montem Calvariae ingrederis, te precor ut benigne me comiteris in via qua anima mea ad aeternitatem tendit. Amo te, o Iesu, amor meus, plus quam meipsum, et ex intimo corde paenitet me te offendisse. Ne permittas ut iterum a te separer. Da mihi ut te semper amem, et deinde fac de me quod vis. Quod tibi placebit, mihi quoque placebit.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Iesus crucem baiulat",
+      "image": "viacrucis_02.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus quomodo Iesus Christus, crucem umeris portans, in itinere memor erat Patri aeterno mortem, quam passurus erat, pro nobis offerre.",
+        "Oratio. — O amabilissime Iesu, amplector omnes adversitates quas, te volente, usque ad mortem tolerare debeo, et per durum dolorem quem crucem portans sustinuisti, te precor ut mihi vires praebeas, ut ego quoque crucem meam forti et patienti animo portare valeam. Amo te, o Iesu, amor meus, et paenitet me te offendisse. Ne permittas ut iterum a te separer. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Iesus primum cadit",
+      "image": "viacrucis_03.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus primum Iesu casum sub pondere crucis. Carnem habebat ob cruentam flagellationem multis modis vulneratam et caput spinis coronatum; tantum praeterea sanguinem effuderat, ut prae virium defectu vix pedes movere posset. Et quia gravi crucis pondere premebatur et a militibus sine clementia urgebatur, idcirco ei accidit ut per viam saepius in terram caderet.",
+        "Oratio. — O mi Iesu, non crucis pondus, sed peccatorum meorum te tot doloribus obruit. Rogo te, per hunc primum casum tuum, ut me ab omni lapsu in peccatum protegas. Amo te, o Iesu, ex toto corde meo; paenitet me te offendisse. Ne permittas ut iterum in peccatum cadam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Iesus Matri suae dolorosae occurrit",
+      "image": "viacrucis_04.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus qualis fuerit in hac via Filii et Matris occursus. Iesus et Maria se invicem aspexerunt, et muti aspectus quos inter se commutaverunt totidem fuerunt sagittae, quae amans utriusque cor transfixerunt.",
+        "Oratio. — O amantissime Iesu, per acerbum dolorem quem in hoc occursu expertus es, fac me, precor, sanctissimae Matris tuae vere devotum. Et tu, o dolorosa Regina mea, intercede pro me et impetra mihi talem Filii tui suppliciorum memoriam, ut mens mea in pia eorum contemplatione semper defixa maneat. Amo te, o Iesu, amor meus; paenitet me te offendisse. Ne permittas ut iterum in te peccem. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Simon Cyrenaeus Iesum adiuvat crucem portare",
+      "image": "viacrucis_05.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus quomodo Iudaei Simonem Cyrenaeum coegerint crucem post Dominum portare, cum viderent Iesum ad singulos passus prae lassitudine paene exspirare, et ex altera parte timerent ne in via moreretur is quem cruci affixum videre volebant.",
+        "Oratio. — O dulcissime Iesu, nolo, sicut Cyrenaeus, crucem respuere. Libenter eam amplector et in me suscipio; praesertim amplector mortem quam mihi statuisti, cum omnibus doloribus quos secum afferet. Mortem meam morti tuae coniungo et, ita coniunctam, tibi in sacrificium offero. Tu amore mei mortuus es; volo et ego amore tui mori, ut tibi placeam. Tu vero gratia tua me adiuva. Te amo, o Iesu, amor meus, et paenitet me te offendisse. Ne permittas ut iterum te offendam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Veronica faciem Iesu sudario abstergit",
+      "image": "viacrucis_06.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus quomodo sancta illa mulier Veronica, videns Iesum doloribus confectum, vultu sudore et sanguine perfuso, linteum ei porrexit, in quo, facie abstersa, imaginem suam impressam reliquit.",
+        "Oratio. — O mi Iesu, formosa olim erat facies tua; nunc autem non ita apparet, adeo vulneribus et sanguine deformata est! Heu me, quam formosa erat et anima mea, cum gratiam tuam per Baptismum recepi; sed peccando eam deformem reddidi. Tu solus, Redemptor meus, antiquam ei pulchritudinem restituere potes. Ut id facias, te per meritum Passionis tuae rogo. Te amo, o Iesu, amor meus, et paenitet me te offendisse. Ne permittas ut iterum te offendam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Iesus iterum cadit",
+      "image": "viacrucis_07.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus secundum Iesu casum sub pondere crucis, in quo omnia venerandi capitis totiusque corporis vulnera altius aperiuntur, et omnes dolentis Domini angustiae renovantur.",
+        "Oratio. — O mitissime Iesu, quoties mihi veniam concessisti! Ego vero in eadem peccata relapsus sum et offensiones meas in te renovavi. Per meritum huius novi casus tui, adiuva me ut in gratia tua usque ad mortem perseverem. Fac ut in omnibus tentationibus quae contra me insurgent ad te semper confugiam. Amo te ex toto corde meo, o Iesu, amor meus; paenitet me te offendisse. Ne permittas ut iterum te offendam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Iesus mulieres Ierusalem alloquitur",
+      "image": "viacrucis_08.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus quomodo hae mulieres, videntes Iesum lassitudine confectum et sanguine coopertum, misericordia tanguntur et uberrime flent. Ipse vero, conversus ad illas, dicit: «Nolite flere super me, sed super vos ipsas flete et super filios vestros».",
+        "Oratio. — O dolorose Iesu, fleo peccata quae contra te commisi, non solum propter poenas quibus me dignum effecerunt, sed praesertim propter tristitiam quam tibi, qui me tantopere dilexisti, attulerunt. Ad fletum me movet minus infernus quam amor tui. O mi Iesu, amo te plus quam meipsum; paenitet me te offendisse. Ne permittas ut iterum te offendam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Iesus tertio cadit",
+      "image": "viacrucis_09.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus tertium Christi casum sub pondere crucis. Cecidit quia nimia erat eius infirmitas et immodica carnificum crudelitas, qui eius gressum accelerare volebant, cum ipse vix passum facere posset.",
+        "Oratio. — O Iesu tam male habite, per meritum huius virium defectus quem in via Calvariae pati voluisti, conforta me, precor, tanto robore, ut nullam iam habeam rationem opinionum hominum et naturam meam vitiosam dominer: haec enim duo causa fuerunt cur amicitiam tuam olim contempserim. Amo te, o Iesu, amor meus, ex toto corde meo; paenitet me te offendisse. Ne permittas ut iterum te offendam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Iesus vestibus spoliatur",
+      "image": "viacrucis_10.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus qua violentia Christo vestes detraxerint. Cum interior tunica carni flagellis apertae valde adhaereret, carnifices, eam detrahentes, cutem quoque eius lacerarunt. Misereamur Domini nostri eumque sic alloquamur:",
+        "Oratio. — O innocentissime Iesu, per meritum doloris quem in hac spoliatione passus es, adiuva me, precor, ut me ab omni affectu rerum creatarum exuam et, tota voluntatis meae inclinatione, ad te solum convertar, qui amore meo tam dignus es. Amo te ex toto corde meo; paenitet me te offendisse. Ne permittas ut iterum te offendam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Iesus cruci affigitur",
+      "image": "viacrucis_11.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus quomodo Iesus super crucem proicitur et, brachiis extensis, vitam suam Patri aeterno in sacrificium pro salute nostra offert. Carnifices eum cruci affigunt et, cruce erecta, in infami patibulo elevatum relinquunt, crudeli morti derelictum.",
+        "Oratio. — O Iesu tam despecte, affige cor meum pedibus tuis, ut vinculo amoris tibi semper alligatus maneam et numquam a te separer. Amo te plus quam meipsum; paenitet me te offendisse. Ne permittas ut iterum te offendam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Iesus in cruce moritur",
+      "image": "viacrucis_12.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus Iesum cruci nostrae affixum. Post tres horas agoniae, doloribus tandem consumptus, corpus morti tradidit et, inclinato capite, emisit spiritum.",
+        "Oratio. — O Iesu mortue, intimis pietatis affectibus motus, deosculor hanc crucem in qua tu mea causa vitae tuae cursum consummasti. Propter peccata commissa infelicem mortem merui; sed mors tua spes mea est. Per merita mortis tuae concede mihi, precor, ut, pedibus tuis amplexus et amore tui flagrans, spiritum meum aliquando reddam. Amo te ex toto corde meo; paenitet me te offendisse. Ne permittas ut iterum te offendam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Iesus de cruce deponitur",
+      "image": "viacrucis_13.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus quomodo duo ex discipulis Iesu, Ioseph et Nicodemus, eum exanimem de cruce deponunt et in bracchiis Matris eius dolorosae collocant, quae Filium mortuum magno amore suscipit et tenere amplectitur.",
+        "Oratio. — O Mater dolorum, per amorem quo Filium tuum diligis, suscipe me servum tuum et roga eum pro me. Et tu, o Redemptor meus, quia pro me mortuus es, benigne fac ut te amem; te solum desidero, nec quidquam praeter te volo. Te amo, o Iesu, amor meus, et paenitet me te offendisse. Ne permittas ut iterum te offendam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te."
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Iesus in sepulcro ponitur",
+      "image": "viacrucis_14.jpg",
+      "paragraphs": [
+        "℣ Adoramus te, Christe, et benedicimus tibi.\n℟ Quia per sanctam crucem tuam redemisti mundum.",
+        "Consideremus quomodo discipuli Iesum exanimem ad locum sepulturae portant. Mater maesta eos comitatur et propriis manibus Filii corpus in sepulcro componit. Tandem sepulcrum clauditur, et omnes discedunt.",
+        "Oratio. — O Iesu sepulte, deosculor hunc lapidem qui te excepit; sed post triduum resurges! Per resurrectionem tuam fac me, precor, in novissimo die tecum gloriosum resurgere et in caelum ire, ubi, tibi in aeternum coniunctus, te per omnem aeternitatem laudabo et amabo. Amo te et paenitet me te offendisse. Ne permittas ut iterum te offendam. Da mihi ut te semper amem, et deinde fac de me quod vis.",
+        "O care Iesu, qui pro me ad mortem pergis, sortem tuam sequi volo, tecum mori cupio.",
+        "Caro Gesù, a morire ten vai per amor mio, voglio venire anch'io, voglio morir con te.◼️"
+      ]
+    }
+  ]
+}

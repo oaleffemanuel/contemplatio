@@ -2,6 +2,7 @@
 // flutter drive --driver=test_driver/integration_test.dart \
 //   --target=integration_test/screenshots_test.dart -d <device>
 import 'package:contemplatio/data/content_repository.dart';
+import 'package:contemplatio/data/image_focus.dart';
 import 'package:contemplatio/data/lumen_settings.dart';
 import 'package:contemplatio/main.dart';
 import 'package:flutter/widgets.dart';
@@ -41,13 +42,17 @@ void main() {
   testWidgets('store screenshots', (t) async {
     SharedPreferences.setMockInitialValues({
       'onboardingDone': true,
+      'tutorial_rosary': true,
+      'tutorial_via': true,
+      'language': 'pt',
       'themeMode': 'dark',
     });
     final settings = await LumenSettings.load();
+    await ImageFocus.load();
     await t.pumpWidget(
       LumenApp(settings: settings, repository: ContentRepository()),
     );
-    await wait(t, 3000);
+    await wait(t, 6000);
     await shot(t, '01-inicio');
 
     await tapText(t, 'Começar');

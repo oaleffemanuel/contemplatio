@@ -1,0 +1,163 @@
+{
+  "id": "breve",
+  "title": "Vía Crucis breve",
+  "author": "Jaculatorias para cada estación",
+  "order": 40,
+  "kind": "jaculatorias",
+  "stations": [
+    {
+      "number": 1,
+      "title": "Jesús es condenado a muerte",
+      "image": "viacrucis_01.jpg",
+      "paragraphs": [
+        "Jesús, acepto las incomprensiones por amor a Ti.",
+        "Señor, líbrame del juicio precipitado.",
+        "Que prefiera Tu voluntad a la aprobación de los demás.",
+        "Madre nuestra, enséñame el silencio que ama."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Jesús carga con la cruz",
+      "image": "viacrucis_02.jpg",
+      "paragraphs": [
+        "Señor, ayúdame a abrazar mi cruz de hoy.",
+        "Jesús, que no me queje, sino que ofrezca.",
+        "Dame constancia en las dificultades.",
+        "Que mi cruz sea camino de unión Contigo."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Jesús cae por primera vez",
+      "image": "viacrucis_03.jpg",
+      "paragraphs": [
+        "Jesús, dame humildad para aceptar mi debilidad.",
+        "Señor, levántame cuando falle.",
+        "Que no me desanime, sino que recomience.",
+        "Madre nuestra, sostén mi mano en el cansancio."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Jesús encuentra a su Madre",
+      "image": "viacrucis_04.jpg",
+      "paragraphs": [
+        "María, consuélame en mis dolores.",
+        "Jesús, que te encuentre en el rostro de los que sufren.",
+        "Madre nuestra, enséñame la fidelidad en el dolor.",
+        "Señor, que sea una presencia que alivia."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "El Cireneo ayuda a Jesús a llevar la cruz",
+      "image": "viacrucis_05.jpg",
+      "paragraphs": [
+        "Jesús, hazme pronto para ayudar al prójimo.",
+        "Señor, que sirva con alegría y sin quejas.",
+        "Que reconozca Tu presencia en quien lo necesita.",
+        "Madre nuestra, ensancha mi corazón para la caridad."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "La Verónica enjuga el rostro de Jesús",
+      "image": "viacrucis_06.jpg",
+      "paragraphs": [
+        "Jesús, imprime Tu rostro en mi alma.",
+        "Señor, dame valentía para ser fiel delante de todos.",
+        "Que tenga gestos de pureza y de consuelo.",
+        "Madre nuestra, guarda mi mirada para las cosas de arriba."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Jesús cae por segunda vez",
+      "image": "viacrucis_07.jpg",
+      "paragraphs": [
+        "Jesús, perdona mis recaídas en las mismas faltas.",
+        "Señor, dame fuerza para perseverar.",
+        "Que no confíe en mí, sino en Tu gracia.",
+        "Madre nuestra, ayúdame a levantarme pronto."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Jesús consuela a las mujeres de Jerusalén",
+      "image": "viacrucis_08.jpg",
+      "paragraphs": [
+        "Jesús, dame un corazón sensible al dolor ajeno.",
+        "Señor, que llore por mis pecados, no por dramas.",
+        "Que tenga palabras de esperanza.",
+        "Madre nuestra, enséñame a consolar con verdad."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Jesús cae por tercera vez",
+      "image": "viacrucis_09.jpg",
+      "paragraphs": [
+        "Jesús, por Tu caída extrema, dame fortaleza hasta el final.",
+        "Señor, que nunca renuncie a la santidad.",
+        "Que me abandone en Tu misericordia.",
+        "Madre nuestra, sé mi fuerza en la última hora."
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Jesús es despojado de sus vestiduras",
+      "image": "viacrucis_10.jpg",
+      "paragraphs": [
+        "Jesús, desprende mi corazón de los bienes de la tierra.",
+        "Señor, dame pureza y sencillez.",
+        "Que nada retenga para mí, todo para Ti.",
+        "Madre nuestra, revísteme con la gracia de Dios."
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Jesús es clavado en la cruz",
+      "image": "viacrucis_11.jpg",
+      "paragraphs": [
+        "Jesús, clava mi corazón al Tuyo en la cruz.",
+        "Señor, acepto los dolores por amor a Ti.",
+        "Que no hiera a los demás con mis palabras.",
+        "Madre nuestra, enséñame el perdón total."
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Jesús muere en la cruz",
+      "image": "viacrucis_12.jpg",
+      "paragraphs": [
+        "Jesús, muero al mundo, vivo para Ti.",
+        "Señor, en Tus manos encomiendo mi espíritu.",
+        "Todo está cumplido: me amaste hasta el extremo.",
+        "Madre nuestra, ponme junto a Tu dolor fiel."
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Jesús es bajado de la cruz",
+      "image": "viacrucis_13.jpg",
+      "paragraphs": [
+        "María, acógeme en Tu regazo de Madre.",
+        "Jesús, que Te reciba con amor en la Eucaristía.",
+        "Madre nuestra, enséñame la piedad sincera.",
+        "Señor, prepara mi corazón para ser Tu sepulcro."
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Jesús es sepultado",
+      "image": "viacrucis_14.jpg",
+      "paragraphs": [
+        "Jesús, que espere con esperanza la Resurrección.",
+        "Señor, que mi vida interior sea Tu descanso.",
+        "Sácame del sepulcro del pecado y de la rutina.",
+        "Madre nuestra, guarda mi fe en el silencio."
+      ]
+    }
+  ]
+}
